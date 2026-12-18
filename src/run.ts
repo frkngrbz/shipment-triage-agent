@@ -10,7 +10,7 @@ const queue = only.length ? only : exceptionQueue();
 const results = [];
 await Sentry.startSpan({ op: 'function', name: `morning-triage ${day}` }, async () => {
   for (const id of queue) {
-    Sentry.setConversationId(`triage-${day}-${id}`);
+    Sentry.setConversationId(`${process.env.TRIAGE_RELEASE ?? "triage@v1"}-${day}-${id}`);
     const r = await triage(id);
     results.push(r);
     console.log(`${id}  steps=${r.steps} in=${r.input_tokens} out=${r.output_tokens} ${r.ms}ms retries=${r.retries} ${(r.error ?? "").slice(0, 120)} ${JSON.stringify(r.tool_calls)}`);
