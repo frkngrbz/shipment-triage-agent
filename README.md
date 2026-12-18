@@ -51,7 +51,7 @@ Each run writes a summary to `runs/<release>-<timestamp>.json` and the tickets a
 ## Scripts
 
 - `npm run compare -- runs/*.json` prints one table across releases: failed runs, retries, tokens, tokens per successful run, median run time, tool calls.
-- `npm run check -- --tickets outbox --day <day>` compares every ticket in an outbox with the desk rules and lists the shipments where the agent chose a different action.
+- `npm run check -- --tickets outbox/tickets.json` compares every ticket the agent recorded with the desk rules and lists the shipments where the agent chose a different action.
 - `npm run desk` renders `outbox/` and the newest run summary as one static page in `demo/index.html`.
 - `npm test` runs the unit tests.
 
