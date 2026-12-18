@@ -3,3 +3,4 @@ outbox/*
 !outbox/.gitkeep
 .env
 runs/
+/demo/
