@@ -5,7 +5,7 @@ import { GoogleGenAI, type Content } from '@google/genai';
 import { declarations, handlers, ToolError } from './tools.ts';
 
 export const AGENT = 'exception-desk';
-const MODEL = process.env.TRIAGE_MODEL ?? 'gemini-2.5-flash';
+const MODEL = process.env.TRIAGE_MODEL ?? 'gemini-3.5-flash-lite';
 const MAX_STEPS = Number(process.env.TRIAGE_MAX_STEPS ?? 12);
 const ai = new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY ?? 'injected-by-proxy' });
 
