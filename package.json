@@ -1,0 +1,17 @@
+{
+  "name": "shipment-triage-agent",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A morning exception desk for last-mile deliveries, traced with Sentry Agent Tracing.",
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "data": "node scripts/gen-data.ts",
+    "triage": "node --import ./src/instrument.ts src/run.ts",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@google/genai": "3.9.0",
+    "@sentry/node": "11.27.0"
+  }
+}

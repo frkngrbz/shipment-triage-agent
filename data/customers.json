@@ -1,0 +1,170 @@
+{
+  "C-3790": {
+    "customer_ref": "C-3790",
+    "preferred_channel": "phone",
+    "quiet_hours": null,
+    "language": "en",
+    "previous_exceptions_90d": 1
+  },
+  "C-2742": {
+    "customer_ref": "C-2742",
+    "preferred_channel": "sms",
+    "quiet_hours": null,
+    "language": "tr",
+    "previous_exceptions_90d": 2
+  },
+  "C-8258": {
+    "customer_ref": "C-8258",
+    "preferred_channel": "email",
+    "quiet_hours": null,
+    "language": "tr",
+    "previous_exceptions_90d": 0
+  },
+  "C-5000": {
+    "customer_ref": "C-5000",
+    "preferred_channel": "phone",
+    "quiet_hours": "21:00-09:00",
+    "language": "en",
+    "previous_exceptions_90d": 0
+  },
+  "C-3530": {
+    "customer_ref": "C-3530",
+    "preferred_channel": "email",
+    "quiet_hours": "21:00-09:00",
+    "language": "en",
+    "previous_exceptions_90d": 0
+  },
+  "C-2786": {
+    "customer_ref": "C-2786",
+    "preferred_channel": "sms",
+    "quiet_hours": null,
+    "language": "tr",
+    "previous_exceptions_90d": 1
+  },
+  "C-9477": {
+    "customer_ref": "C-9477",
+    "preferred_channel": "phone",
+    "quiet_hours": "21:00-09:00",
+    "language": "tr",
+    "previous_exceptions_90d": 3
+  },
+  "C-7404": {
+    "customer_ref": "C-7404",
+    "preferred_channel": "sms",
+    "quiet_hours": null,
+    "language": "en",
+    "previous_exceptions_90d": 3
+  },
+  "C-7201": {
+    "customer_ref": "C-7201",
+    "preferred_channel": "email",
+    "quiet_hours": null,
+    "language": "tr",
+    "previous_exceptions_90d": 1
+  },
+  "C-7157": {
+    "customer_ref": "C-7157",
+    "preferred_channel": "sms",
+    "quiet_hours": "22:00-08:00",
+    "language": "tr",
+    "previous_exceptions_90d": 3
+  },
+  "C-1579": {
+    "customer_ref": "C-1579",
+    "preferred_channel": "phone",
+    "quiet_hours": null,
+    "language": "tr",
+    "previous_exceptions_90d": 2
+  },
+  "C-8449": {
+    "customer_ref": "C-8449",
+    "preferred_channel": "sms",
+    "quiet_hours": "21:00-09:00",
+    "language": "tr",
+    "previous_exceptions_90d": 1
+  },
+  "C-8126": {
+    "customer_ref": "C-8126",
+    "preferred_channel": "sms",
+    "quiet_hours": null,
+    "language": "tr",
+    "previous_exceptions_90d": 2
+  },
+  "C-5988": {
+    "customer_ref": "C-5988",
+    "preferred_channel": "sms",
+    "quiet_hours": "21:00-09:00",
+    "language": "tr",
+    "previous_exceptions_90d": 0
+  },
+  "C-8013": {
+    "customer_ref": "C-8013",
+    "preferred_channel": "phone",
+    "quiet_hours": "21:00-09:00",
+    "language": "tr",
+    "previous_exceptions_90d": 1
+  },
+  "C-4660": {
+    "customer_ref": "C-4660",
+    "preferred_channel": "phone",
+    "quiet_hours": "21:00-09:00",
+    "language": "en",
+    "previous_exceptions_90d": 0
+  },
+  "C-2698": {
+    "customer_ref": "C-2698",
+    "preferred_channel": "sms",
+    "quiet_hours": "22:00-08:00",
+    "language": "tr",
+    "previous_exceptions_90d": 0
+  },
+  "C-7652": {
+    "customer_ref": "C-7652",
+    "preferred_channel": "email",
+    "quiet_hours": "22:00-08:00",
+    "language": "tr",
+    "previous_exceptions_90d": 3
+  },
+  "C-4041": {
+    "customer_ref": "C-4041",
+    "preferred_channel": "email",
+    "quiet_hours": "21:00-09:00",
+    "language": "tr",
+    "previous_exceptions_90d": 2
+  },
+  "C-8929": {
+    "customer_ref": "C-8929",
+    "preferred_channel": "email",
+    "quiet_hours": null,
+    "language": "en",
+    "previous_exceptions_90d": 3
+  },
+  "C-3993": {
+    "customer_ref": "C-3993",
+    "preferred_channel": "sms",
+    "quiet_hours": "22:00-08:00",
+    "language": "en",
+    "previous_exceptions_90d": 0
+  },
+  "C-7256": {
+    "customer_ref": "C-7256",
+    "preferred_channel": "sms",
+    "quiet_hours": "22:00-08:00",
+    "language": "tr",
+    "previous_exceptions_90d": 2
+  },
+  "C-8297": {
+    "customer_ref": "C-8297",
+    "preferred_channel": "email",
+    "quiet_hours": "21:00-09:00",
+    "language": "en",
+    "previous_exceptions_90d": 1
+  },
+  "C-7989": {
+    "customer_ref": "C-7989",
+    "preferred_channel": "sms",
+    "quiet_hours": "21:00-09:00",
+    "language": "tr",
+    "previous_exceptions_90d": 1
+  }
+}

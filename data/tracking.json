@@ -1,0 +1,2426 @@
+{
+  "SHP-700037": [
+    {
+      "event_id": "EV-SHP-700037-0",
+      "status": "picked_up",
+      "reason": null,
+      "at": "2026-12-15T15:00:00.000Z",
+      "location": {
+        "facility": "HUB-ANATOLIA-1",
+        "district": "Uskudar",
+        "lat": 40.94312204481103,
+        "lon": 29.09049173821695
+      },
+      "device": {
+        "scanner_id": "SCN-388",
+        "firmware": "4.18.2",
+        "battery_pct": 8
+      },
+      "raw_scan": {
+        "barcode": "SHP-700037-0",
+        "symbology": "CODE128",
+        "read_ms": 95,
+        "retries": 2
+      },
+      "courier": {
+        "courier_id": "CR-24",
+        "route_id": "RT-16"
+      }
+    },
+    {
+      "event_id": "EV-SHP-700037-1",
+      "status": "arrived_hub",
+      "reason": null,
+      "at": "2026-12-15T20:00:00.000Z",
+      "location": {
+        "facility": "HUB-EUROPE-1",
+        "district": "Pendik",
+        "lat": 40.99972946390044,
+        "lon": 29.019011352490633
+      },
+      "device": {
+        "scanner_id": "SCN-5935",
+        "firmware": "4.18.2",
+        "battery_pct": 18
+      },
+      "raw_scan": {
+        "barcode": "SHP-700037-1",
+        "symbology": "CODE128",
+        "read_ms": 100,
+        "retries": 2
+      },
+      "courier": {
+        "courier_id": "CR-153",
+        "route_id": "RT-63"
+      }
+    },
+    {
+      "event_id": "EV-SHP-700037-2",
+      "status": "damage_reported",
+      "reason": "outer_box_crushed",
+      "at": "2026-12-15T23:00:00.000Z",
+      "location": {
+        "facility": "HUB-ANATOLIA-1",
+        "district": "Maltepe",
+        "lat": 40.921049166470766,
+        "lon": 29.17485309834592
+      },
+      "device": {
+        "scanner_id": "SCN-36",
+        "firmware": "4.18.2",
+        "battery_pct": 98
+      },
+      "raw_scan": {
+        "barcode": "SHP-700037-2",
+        "symbology": "CODE128",
+        "read_ms": 161,
+        "retries": 1
+      },
+      "courier": {
+        "courier_id": "CR-493",
+        "route_id": "RT-22"
+      }
+    }
+  ],
+  "SHP-700074": [
+    {
+      "event_id": "EV-SHP-700074-0",
+      "status": "picked_up",
+      "reason": null,
+      "at": "2026-12-17T04:00:00.000Z",
+      "location": {
+        "facility": "HUB-ANATOLIA-2",
+        "district": "Kadikoy",
+        "lat": 40.93918969309889,
+        "lon": 29.09502444700338
+      },
+      "device": {
+        "scanner_id": "SCN-743",
+        "firmware": "4.18.2",
+        "battery_pct": 21
+      },
+      "raw_scan": {
+        "barcode": "SHP-700074-0",
+        "symbology": "CODE128",
+        "read_ms": 26,
+        "retries": 1
+      },
+      "courier": {
+        "courier_id": "CR-39",
+        "route_id": "RT-77"
+      }
+    },
+    {
+      "event_id": "EV-SHP-700074-1",
+      "status": "arrived_hub",
+      "reason": null,
+      "at": "2026-12-17T14:00:00.000Z",
+      "location": {
+        "facility": "HUB-ANATOLIA-1",
+        "district": "Kartal",
+        "lat": 40.92516480160411,
+        "lon": 29.12999377185479
+      },
+      "device": {
+        "scanner_id": "SCN-6514",
+        "firmware": "4.18.2",
+        "battery_pct": 4
+      },
+      "raw_scan": {
+        "barcode": "SHP-700074-1",
+        "symbology": "CODE128",
+        "read_ms": 70,
+        "retries": 1
+      },
+      "courier": {
+        "courier_id": "CR-119",
+        "route_id": "RT-12"
+      }
+    },
+    {
+      "event_id": "EV-SHP-700074-2",
+      "status": "out_for_delivery",
+      "reason": null,
+      "at": "2026-12-18T10:00:00.000Z",
+      "location": {
+        "facility": "HUB-ANATOLIA-2",
+        "district": "Atasehir",
+        "lat": 40.95877028768882,
+        "lon": 29.073444065963848
+      },
+      "device": {
+        "scanner_id": "SCN-6554",
+        "firmware": "4.18.2",
+        "battery_pct": 83
+      },
+      "raw_scan": {
+        "barcode": "SHP-700074-2",
+        "symbology": "CODE128",
+        "read_ms": 135,
+        "retries": 0
+      },
+      "courier": {
+        "courier_id": "CR-137",
+        "route_id": "RT-2"
+      }
+    },
+    {
+      "event_id": "EV-SHP-700074-3",
+      "status": "attempt_failed",
+      "reason": "refused_by_recipient",
+      "at": "2026-12-19T07:00:00.000Z",
+      "location": {
+        "facility": "HUB-ANATOLIA-1",
+        "district": "Maltepe",
+        "lat": 40.97964210205246,
+        "lon": 29.187051328644156
+      },
+      "device": {
+        "scanner_id": "SCN-3000",
+        "firmware": "4.18.2",
+        "battery_pct": 87
+      },
+      "raw_scan": {
+        "barcode": "SHP-700074-3",
+        "symbology": "CODE128",
+        "read_ms": 211,
+        "retries": 1
+      },
+      "courier": {
+        "courier_id": "CR-103",
+        "route_id": "RT-16"
+      }
+    }
+  ],
+  "SHP-700111": [
+    {
+      "event_id": "EV-SHP-700111-0",
+      "status": "picked_up",
+      "reason": null,
+      "at": "2026-12-14T21:00:00.000Z",
+      "location": {
+        "facility": "HUB-ANATOLIA-1",
+        "district": "Kartal",
+        "lat": 40.91004381726962,
+        "lon": 29.017095009144395
+      },
+      "device": {
+        "scanner_id": "SCN-5864",
+        "firmware": "4.18.2",
+        "battery_pct": 62
+      },
+      "raw_scan": {
+        "barcode": "SHP-700111-0",
+        "symbology": "CODE128",
+        "read_ms": 75,
+        "retries": 0
+      },
+      "courier": {
+        "courier_id": "CR-383",
+        "route_id": "RT-67"
+      }
+    },
+    {
+      "event_id": "EV-SHP-700111-1",
+      "status": "arrived_hub",
+      "reason": null,
+      "at": "2026-12-15T01:00:00.000Z",
+      "location": {
+        "facility": "HUB-ANATOLIA-2",
+        "district": "Uskudar",
+        "lat": 40.9163685997948,
+        "lon": 29.13436049032025
+      },
+      "device": {
+        "scanner_id": "SCN-2117",
+        "firmware": "4.18.2",
+        "battery_pct": 16
+      },
+      "raw_scan": {
+        "barcode": "SHP-700111-1",
+        "symbology": "CODE128",
+        "read_ms": 187,
+        "retries": 0
+      },
+      "courier": {
+        "courier_id": "CR-323",
+        "route_id": "RT-40"
+      }
+    },
+    {
+      "event_id": "EV-SHP-700111-2",
+      "status": "damage_reported",
+      "reason": "outer_box_crushed",
+      "at": "2026-12-15T05:00:00.000Z",
+      "location": {
+        "facility": "HUB-EUROPE-1",
+        "district": "Pendik",
+        "lat": 40.90802219456527,
+        "lon": 29.13403111938387
+      },
+      "device": {
+        "scanner_id": "SCN-9809",
+        "firmware": "4.18.2",
+        "battery_pct": 47
+      },
+      "raw_scan": {
+        "barcode": "SHP-700111-2",
+        "symbology": "CODE128",
+        "read_ms": 292,
+        "retries": 1
+      },
+      "courier": {
+        "courier_id": "CR-88",
+        "route_id": "RT-59"
+      }
+    }
+  ],
+  "SHP-700148": [
+    {
+      "event_id": "EV-SHP-700148-0",
+      "status": "picked_up",
+      "reason": null,
+      "at": "2026-12-16T04:00:00.000Z",
+      "location": {
+        "facility": "HUB-EUROPE-1",
+        "district": "Maltepe",
+        "lat": 40.966803830652495,
+        "lon": 29.139647292066364
+      },
+      "device": {
+        "scanner_id": "SCN-2801",
+        "firmware": "4.18.2",
+        "battery_pct": 15
+      },
+      "raw_scan": {
+        "barcode": "SHP-700148-0",
+        "symbology": "CODE128",
+        "read_ms": 271,
+        "retries": 1
+      },
+      "courier": {
+        "courier_id": "CR-291",
+        "route_id": "RT-9"
+      }
+    },
+    {
+      "event_id": "EV-SHP-700148-1",
+      "status": "arrived_hub",
+      "reason": null,
+      "at": "2026-12-17T02:00:00.000Z",
+      "location": {
+        "facility": "HUB-ANATOLIA-1",
+        "district": "Uskudar",
+        "lat": 40.95604329006746,
+        "lon": 29.16201268597506
+      },
+      "device": {
+        "scanner_id": "SCN-666",
+        "firmware": "4.18.2",
+        "battery_pct": 68
+      },
+      "raw_scan": {
+        "barcode": "SHP-700148-1",
+        "symbology": "CODE128",
+        "read_ms": 103,
+        "retries": 1
+      },
+      "courier": {
+        "courier_id": "CR-445",
+        "route_id": "RT-84"
+      }
+    },
+    {
+      "event_id": "EV-SHP-700148-2",
+      "status": "out_for_delivery",
+      "reason": null,
+      "at": "2026-12-17T17:00:00.000Z",
+      "location": {
+        "facility": "HUB-EUROPE-1",
+        "district": "Umraniye",
+        "lat": 40.90412344087381,
+        "lon": 29.188054548949005
+      },
+      "device": {
+        "scanner_id": "SCN-7264",
+        "firmware": "4.18.2",
+        "battery_pct": 6
+      },
+      "raw_scan": {
+        "barcode": "SHP-700148-2",
+        "symbology": "CODE128",
+        "read_ms": 74,
+        "retries": 2
+      },
+      "courier": {
+        "courier_id": "CR-466",
+        "route_id": "RT-11"
+      }
+    },
+    {
+      "event_id": "EV-SHP-700148-3",
+      "status": "attempt_failed",
+      "reason": "recipient_absent",
+      "at": "2026-12-18T06:00:00.000Z",
+      "location": {
+        "facility": "HUB-EUROPE-1",
+        "district": "Besiktas",
+        "lat": 40.93968087160028,
+        "lon": 29.05281452392228
+      },
+      "device": {
+        "scanner_id": "SCN-7131",
+        "firmware": "4.18.2",
+        "battery_pct": 79
+      },
+      "raw_scan": {
+        "barcode": "SHP-700148-3",
+        "symbology": "CODE128",
+        "read_ms": 214,
+        "retries": 1
+      },
+      "courier": {
+        "courier_id": "CR-315",
+        "route_id": "RT-11"
+      }
+    },
+    {
+      "event_id": "EV-SHP-700148-4",
+      "status": "out_for_delivery",
+      "reason": null,
+      "at": "2026-12-19T03:00:00.000Z",
+      "location": {
+        "facility": "HUB-ANATOLIA-1",
+        "district": "Maltepe",
+        "lat": 40.95652145899366,
+        "lon": 29.01027645794675
+      },
+      "device": {
+        "scanner_id": "SCN-3418",
+        "firmware": "4.18.2",
+        "battery_pct": 73
+      },
+      "raw_scan": {
+        "barcode": "SHP-700148-4",
+        "symbology": "CODE128",
+        "read_ms": 245,
+        "retries": 2
+      },
+      "courier": {
+        "courier_id": "CR-380",
+        "route_id": "RT-21"
+      }
+    },
+    {
+      "event_id": "EV-SHP-700148-5",
+      "status": "attempt_failed",
+      "reason": "recipient_absent",
+      "at": "2026-12-19T11:00:00.000Z",
+      "location": {
+        "facility": "HUB-EUROPE-1",
+        "district": "Besiktas",
+        "lat": 40.997270843759175,
+        "lon": 29.149630089802667
+      },
+      "device": {
+        "scanner_id": "SCN-3621",
+        "firmware": "4.18.2",
+        "battery_pct": 99
+      },
+      "raw_scan": {
+        "barcode": "SHP-700148-5",
+        "symbology": "CODE128",
+        "read_ms": 209,
+        "retries": 0
+      },
+      "courier": {
+        "courier_id": "CR-233",
+        "route_id": "RT-85"
+      }
+    }
+  ],
+  "SHP-700185": [
+    {
+      "event_id": "EV-SHP-700185-0",
+      "status": "picked_up",
+      "reason": null,
+      "at": "2026-12-14T18:00:00.000Z",
+      "location": {
+        "facility": "HUB-ANATOLIA-2",
+        "district": "Uskudar",
+        "lat": 40.94399959682487,
+        "lon": 29.10502342642285
+      },
+      "device": {
+        "scanner_id": "SCN-8303",
+        "firmware": "4.18.2",
+        "battery_pct": 52
+      },
+      "raw_scan": {
+        "barcode": "SHP-700185-0",
+        "symbology": "CODE128",
+        "read_ms": 97,
+        "retries": 1
+      },
+      "courier": {
+        "courier_id": "CR-160",
+        "route_id": "RT-43"
+      }
+    },
+    {
+      "event_id": "EV-SHP-700185-1",
+      "status": "arrived_hub",
+      "reason": null,
+      "at": "2026-12-15T02:00:00.000Z",
+      "location": {
+        "facility": "HUB-ANATOLIA-1",
+        "district": "Uskudar",
+        "lat": 40.92145045881625,
+        "lon": 29.097135840449482
+      },
+      "device": {
+        "scanner_id": "SCN-4101",
+        "firmware": "4.18.2",
+        "battery_pct": 82
+      },
+      "raw_scan": {
+        "barcode": "SHP-700185-1",
+        "symbology": "CODE128",
+        "read_ms": 146,
+        "retries": 0
+      },
+      "courier": {
+        "courier_id": "CR-86",
+        "route_id": "RT-12"
+      }
+    },
+    {
+      "event_id": "EV-SHP-700185-2",
+      "status": "out_for_delivery",
+      "reason": null,
+      "at": "2026-12-15T20:00:00.000Z",
+      "location": {
+        "facility": "HUB-EUROPE-1",
+        "district": "Uskudar",
+        "lat": 40.902248159330334,
+        "lon": 29.082032257085665
+      },
+      "device": {
+        "scanner_id": "SCN-9496",
+        "firmware": "4.18.2",
+        "battery_pct": 24
+      },
+      "raw_scan": {
+        "barcode": "SHP-700185-2",
+        "symbology": "CODE128",
+        "read_ms": 35,
+        "retries": 2
+      },
+      "courier": {
+        "courier_id": "CR-97",
+        "route_id": "RT-21"
+      }
+    },
+    {
+      "event_id": "EV-SHP-700185-3",
+      "status": "attempt_failed",
+      "reason": "address_not_found",
+      "at": "2026-12-16T15:00:00.000Z",
+      "location": {
+        "facility": "HUB-EUROPE-1",
+        "district": "Maltepe",
+        "lat": 40.94617737934459,
+        "lon": 29.051920701935888
+      },
+      "device": {
+        "scanner_id": "SCN-7679",
+        "firmware": "4.18.2",
+        "battery_pct": 96
+      },
+      "raw_scan": {
+        "barcode": "SHP-700185-3",
+        "symbology": "CODE128",
+        "read_ms": 254,
+        "retries": 0
+      },
+      "courier": {
+        "courier_id": "CR-208",
+        "route_id": "RT-50"
+      }
+    }
+  ],
+  "SHP-700222": [
+    {
+      "event_id": "EV-SHP-700222-0",
+      "status": "picked_up",
+      "reason": null,
+      "at": "2026-12-17T13:00:00.000Z",
+      "location": {
+        "facility": "HUB-EUROPE-1",
+        "district": "Umraniye",
+        "lat": 40.97625097397249,
+        "lon": 29.15211671879515
+      },
+      "device": {
+        "scanner_id": "SCN-6427",
+        "firmware": "4.18.2",
+        "battery_pct": 61
+      },
+      "raw_scan": {
+        "barcode": "SHP-700222-0",
+        "symbology": "CODE128",
+        "read_ms": 267,
+        "retries": 1
+      },
+      "courier": {
+        "courier_id": "CR-487",
+        "route_id": "RT-55"
+      }
+    },
+    {
+      "event_id": "EV-SHP-700222-1",
+      "status": "arrived_hub",
+      "reason": null,
+      "at": "2026-12-17T22:00:00.000Z",
+      "location": {
+        "facility": "HUB-ANATOLIA-2",
+        "district": "Kadikoy",
+        "lat": 40.99698019493371,
+        "lon": 29.165157670108602
+      },
+      "device": {
+        "scanner_id": "SCN-5901",
+        "firmware": "4.18.2",
+        "battery_pct": 39
+      },
+      "raw_scan": {
+        "barcode": "SHP-700222-1",
+        "symbology": "CODE128",
+        "read_ms": 100,
+        "retries": 2
+      },
+      "courier": {
+        "courier_id": "CR-168",
+        "route_id": "RT-38"
+      }
+    },
+    {
+      "event_id": "EV-SHP-700222-2",
+      "status": "out_for_delivery",
+      "reason": null,
+      "at": "2026-12-18T07:00:00.000Z",
+      "location": {
+        "facility": "HUB-EUROPE-1",
+        "district": "Pendik",
+        "lat": 40.95475571809802,
+        "lon": 29.17054781485349
+      },
+      "device": {
+        "scanner_id": "SCN-7435",
+        "firmware": "4.18.2",
+        "battery_pct": 88
+      },
+      "raw_scan": {
+        "barcode": "SHP-700222-2",
+        "symbology": "CODE128",
+        "read_ms": 264,
+        "retries": 2
+      },
+      "courier": {
+        "courier_id": "CR-255",
+        "route_id": "RT-33"
+      }
+    },
+    {
+      "event_id": "EV-SHP-700222-3",
+      "status": "attempt_failed",
+      "reason": "refused_by_recipient",
+      "at": "2026-12-18T19:00:00.000Z",
+      "location": {
+        "facility": "HUB-ANATOLIA-2",
+        "district": "Maltepe",
+        "lat": 40.99758419315331,
+        "lon": 29.105430610710755
+      },
+      "device": {
+        "scanner_id": "SCN-6724",
+        "firmware": "4.18.2",
+        "battery_pct": 84
+      },
+      "raw_scan": {
+        "barcode": "SHP-700222-3",
+        "symbology": "CODE128",
+        "read_ms": 106,
+        "retries": 1
+      },
+      "courier": {
+        "courier_id": "CR-117",
+        "route_id": "RT-72"
+      }
+    }
+  ],
+  "SHP-700259": [
+    {
+      "event_id": "EV-SHP-700259-0",
+      "status": "picked_up",
+      "reason": null,
+      "at": "2026-12-15T21:00:00.000Z",
+      "location": {
+        "facility": "HUB-EUROPE-1",
+        "district": "Maltepe",
+        "lat": 40.98894964614883,
+        "lon": 29.066725359251723
+      },
+      "device": {
+        "scanner_id": "SCN-3790",
+        "firmware": "4.18.2",
+        "battery_pct": 87
+      },
+      "raw_scan": {
+        "barcode": "SHP-700259-0",
+        "symbology": "CODE128",
+        "read_ms": 45,
+        "retries": 0
+      },
+      "courier": {
+        "courier_id": "CR-448",
+        "route_id": "RT-25"
+      }
+    },
+    {
+      "event_id": "EV-SHP-700259-1",
+      "status": "arrived_hub",
+      "reason": null,
+      "at": "2026-12-16T12:00:00.000Z",
+      "location": {
+        "facility": "HUB-ANATOLIA-1",
+        "district": "Pendik",
+        "lat": 40.9448196874233,
+        "lon": 29.02763011902571
+      },
+      "device": {
+        "scanner_id": "SCN-3553",
+        "firmware": "4.18.2",
+        "battery_pct": 86
+      },
+      "raw_scan": {
+        "barcode": "SHP-700259-1",
+        "symbology": "CODE128",
+        "read_ms": 247,
+        "retries": 0
+      },
+      "courier": {
+        "courier_id": "CR-152",
+        "route_id": "RT-33"
+      }
+    },
+    {
+      "event_id": "EV-SHP-700259-2",
+      "status": "damage_reported",
+      "reason": "outer_box_crushed",
+      "at": "2026-12-17T04:00:00.000Z",
+      "location": {
+        "facility": "HUB-EUROPE-1",
+        "district": "Umraniye",
+        "lat": 40.96716060922481,
+        "lon": 29.073353452282028
+      },
+      "device": {
+        "scanner_id": "SCN-5118",
+        "firmware": "4.18.2",
+        "battery_pct": 10
+      },
+      "raw_scan": {
+        "barcode": "SHP-700259-2",
+        "symbology": "CODE128",
+        "read_ms": 11,
+        "retries": 1
+      },
+      "courier": {
+        "courier_id": "CR-126",
+        "route_id": "RT-88"
+      }
+    }
+  ],
+  "SHP-700296": [
+    {
+      "event_id": "EV-SHP-700296-0",
+      "status": "picked_up",
+      "reason": null,
+      "at": "2026-12-17T23:00:00.000Z",
+      "location": {
+        "facility": "HUB-ANATOLIA-2",
+        "district": "Kadikoy",
+        "lat": 40.96730615496635,
+        "lon": 29.002404336584732
+      },
+      "device": {
+        "scanner_id": "SCN-6277",
+        "firmware": "4.18.2",
+        "battery_pct": 74
+      },
+      "raw_scan": {
+        "barcode": "SHP-700296-0",
+        "symbology": "CODE128",
+        "read_ms": 179,
+        "retries": 2
+      },
+      "courier": {
+        "courier_id": "CR-28",
+        "route_id": "RT-61"
+      }
+    },
+    {
+      "event_id": "EV-SHP-700296-1",
+      "status": "arrived_hub",
+      "reason": null,
+      "at": "2026-12-18T06:00:00.000Z",
+      "location": {
+        "facility": "HUB-EUROPE-1",
+        "district": "Uskudar",
+        "lat": 40.942539326497354,
+        "lon": 29.192089609615504
+      },
+      "device": {
+        "scanner_id": "SCN-232",
+        "firmware": "4.18.2",
+        "battery_pct": 3
+      },
+      "raw_scan": {
+        "barcode": "SHP-700296-1",
+        "symbology": "CODE128",
+        "read_ms": 288,
+        "retries": 2
+      },
+      "courier": {
+        "courier_id": "CR-356",
+        "route_id": "RT-50"
+      }
+    },
+    {
+      "event_id": "EV-SHP-700296-2",
+      "status": "out_for_delivery",
+      "reason": null,
+      "at": "2026-12-19T04:00:00.000Z",
+      "location": {
+        "facility": "HUB-EUROPE-1",
+        "district": "Besiktas",
+        "lat": 40.96560649476014,
+        "lon": 29.148594841221346
+      },
+      "device": {
+        "scanner_id": "SCN-3764",
+        "firmware": "4.18.2",
+        "battery_pct": 57
+      },
+      "raw_scan": {
+        "barcode": "SHP-700296-2",
+        "symbology": "CODE128",
+        "read_ms": 131,
+        "retries": 0
+      },
+      "courier": {
+        "courier_id": "CR-458",
+        "route_id": "RT-88"
+      }
+    },
+    {
+      "event_id": "EV-SHP-700296-3",
+      "status": "attempt_failed",
+      "reason": "refused_by_recipient",
+      "at": "2026-12-19T15:00:00.000Z",
+      "location": {
+        "facility": "HUB-ANATOLIA-1",
+        "district": "Umraniye",
+        "lat": 40.91550244388636,
+        "lon": 29.058033488038927
+      },
+      "device": {
+        "scanner_id": "SCN-1944",
+        "firmware": "4.18.2",
+        "battery_pct": 35
+      },
+      "raw_scan": {
+        "barcode": "SHP-700296-3",
+        "symbology": "CODE128",
+        "read_ms": 183,
+        "retries": 1
+      },
+      "courier": {
+        "courier_id": "CR-94",
+        "route_id": "RT-9"
+      }
+    }
+  ],
+  "SHP-700333": [
+    {
+      "event_id": "EV-SHP-700333-0",
+      "status": "picked_up",
+      "reason": null,
+      "at": "2026-12-16T20:00:00.000Z",
+      "location": {
+        "facility": "HUB-EUROPE-1",
+        "district": "Maltepe",
+        "lat": 40.997031222959045,
+        "lon": 29.040005416795612
+      },
+      "device": {
+        "scanner_id": "SCN-3179",
+        "firmware": "4.18.2",
+        "battery_pct": 37
+      },
+      "raw_scan": {
+        "barcode": "SHP-700333-0",
+        "symbology": "CODE128",
+        "read_ms": 231,
+        "retries": 2
+      },
+      "courier": {
+        "courier_id": "CR-69",
+        "route_id": "RT-12"
+      }
+    },
+    {
+      "event_id": "EV-SHP-700333-1",
+      "status": "arrived_hub",
+      "reason": null,
+      "at": "2026-12-16T23:00:00.000Z",
+      "location": {
+        "facility": "HUB-EUROPE-1",
+        "district": "Besiktas",
+        "lat": 40.94663200047798,
+        "lon": 29.10840482902713
+      },
+      "device": {
+        "scanner_id": "SCN-9761",
+        "firmware": "4.18.2",
+        "battery_pct": 60
+      },
+      "raw_scan": {
+        "barcode": "SHP-700333-1",
+        "symbology": "CODE128",
+        "read_ms": 23,
+        "retries": 0
+      },
+      "courier": {
+        "courier_id": "CR-474",
+        "route_id": "RT-84"
+      }
+    }
+  ],
+  "SHP-700370": [
+    {
+      "event_id": "EV-SHP-700370-0",
+      "status": "picked_up",
+      "reason": null,
+      "at": "2026-12-14T18:00:00.000Z",
+      "location": {
+        "facility": "HUB-EUROPE-1",
+        "district": "Kadikoy",
+        "lat": 40.93938561808318,
+        "lon": 29.13909340160899
+      },
+      "device": {
+        "scanner_id": "SCN-4575",
+        "firmware": "4.18.2",
+        "battery_pct": 43
+      },
+      "raw_scan": {
+        "barcode": "SHP-700370-0",
+        "symbology": "CODE128",
+        "read_ms": 187,
+        "retries": 2
+      },
+      "courier": {
+        "courier_id": "CR-361",
+        "route_id": "RT-37"
+      }
+    },
+    {
+      "event_id": "EV-SHP-700370-1",
+      "status": "arrived_hub",
+      "reason": null,
+      "at": "2026-12-15T12:00:00.000Z",
+      "location": {
+        "facility": "HUB-ANATOLIA-1",
+        "district": "Pendik",
+        "lat": 40.95620690158103,
+        "lon": 29.032921911217272
+      },
+      "device": {
+        "scanner_id": "SCN-9573",
+        "firmware": "4.18.2",
+        "battery_pct": 48
+      },
+      "raw_scan": {
+        "barcode": "SHP-700370-1",
+        "symbology": "CODE128",
+        "read_ms": 181,
+        "retries": 1
+      },
+      "courier": {
+        "courier_id": "CR-381",
+        "route_id": "RT-40"
+      }
+    },
+    {
+      "event_id": "EV-SHP-700370-2",
+      "status": "out_for_delivery",
+      "reason": null,
+      "at": "2026-12-15T22:00:00.000Z",
+      "location": {
+        "facility": "HUB-ANATOLIA-1",
+        "district": "Umraniye",
+        "lat": 40.98494222643785,
+        "lon": 29.16613652505912
+      },
+      "device": {
+        "scanner_id": "SCN-2329",
+        "firmware": "4.18.2",
+        "battery_pct": 56
+      },
+      "raw_scan": {
+        "barcode": "SHP-700370-2",
+        "symbology": "CODE128",
+        "read_ms": 225,
+        "retries": 1
+      },
+      "courier": {
+        "courier_id": "CR-462",
+        "route_id": "RT-57"
+      }
+    },
+    {
+      "event_id": "EV-SHP-700370-3",
+      "status": "attempt_failed",
+      "reason": "recipient_absent",
+      "at": "2026-12-16T01:00:00.000Z",
+      "location": {
+        "facility": "HUB-ANATOLIA-1",
+        "district": "Atasehir",
+        "lat": 40.99683399403002,
+        "lon": 29.055039236415176
+      },
+      "device": {
+        "scanner_id": "SCN-1610",
+        "firmware": "4.18.2",
+        "battery_pct": 74
+      },
+      "raw_scan": {
+        "barcode": "SHP-700370-3",
+        "symbology": "CODE128",
+        "read_ms": 51,
+        "retries": 2
+      },
+      "courier": {
+        "courier_id": "CR-347",
+        "route_id": "RT-70"
+      }
+    },
+    {
+      "event_id": "EV-SHP-700370-4",
+      "status": "out_for_delivery",
+      "reason": null,
+      "at": "2026-12-16T12:00:00.000Z",
+      "location": {
+        "facility": "HUB-ANATOLIA-2",
+        "district": "Maltepe",
+        "lat": 40.97046890677884,
+        "lon": 29.161325699230655
+      },
+      "device": {
+        "scanner_id": "SCN-5335",
+        "firmware": "4.18.2",
+        "battery_pct": 56
+      },
+      "raw_scan": {
+        "barcode": "SHP-700370-4",
+        "symbology": "CODE128",
+        "read_ms": 150,
+        "retries": 2
+      },
+      "courier": {
+        "courier_id": "CR-87",
+        "route_id": "RT-31"
+      }
+    },
+    {
+      "event_id": "EV-SHP-700370-5",
+      "status": "attempt_failed",
+      "reason": "recipient_absent",
+      "at": "2026-12-16T21:00:00.000Z",
+      "location": {
+        "facility": "HUB-ANATOLIA-1",
+        "district": "Kadikoy",
+        "lat": 40.95521886919159,
+        "lon": 29.023695871978997
+      },
+      "device": {
+        "scanner_id": "SCN-925",
+        "firmware": "4.18.2",
+        "battery_pct": 56
+      },
+      "raw_scan": {
+        "barcode": "SHP-700370-5",
+        "symbology": "CODE128",
+        "read_ms": 117,
+        "retries": 2
+      },
+      "courier": {
+        "courier_id": "CR-323",
+        "route_id": "RT-5"
+      }
+    }
+  ],
+  "SHP-700407": [
+    {
+      "event_id": "EV-SHP-700407-0",
+      "status": "picked_up",
+      "reason": null,
+      "at": "2026-12-17T19:00:00.000Z",
+      "location": {
+        "facility": "HUB-ANATOLIA-2",
+        "district": "Maltepe",
+        "lat": 40.92922894142102,
+        "lon": 29.054651256185025
+      },
+      "device": {
+        "scanner_id": "SCN-1470",
+        "firmware": "4.18.2",
+        "battery_pct": 2
+      },
+      "raw_scan": {
+        "barcode": "SHP-700407-0",
+        "symbology": "CODE128",
+        "read_ms": 171,
+        "retries": 1
+      },
+      "courier": {
+        "courier_id": "CR-65",
+        "route_id": "RT-36"
+      }
+    },
+    {
+      "event_id": "EV-SHP-700407-1",
+      "status": "arrived_hub",
+      "reason": null,
+      "at": "2026-12-18T16:00:00.000Z",
+      "location": {
+        "facility": "HUB-ANATOLIA-1",
+        "district": "Kartal",
+        "lat": 40.96567505858838,
+        "lon": 29.00100725959055
+      },
+      "device": {
+        "scanner_id": "SCN-2798",
+        "firmware": "4.18.2",
+        "battery_pct": 38
+      },
+      "raw_scan": {
+        "barcode": "SHP-700407-1",
+        "symbology": "CODE128",
+        "read_ms": 3,
+        "retries": 2
+      },
+      "courier": {
+        "courier_id": "CR-196",
+        "route_id": "RT-21"
+      }
+    },
+    {
+      "event_id": "EV-SHP-700407-2",
+      "status": "out_for_delivery",
+      "reason": null,
+      "at": "2026-12-18T22:00:00.000Z",
+      "location": {
+        "facility": "HUB-ANATOLIA-2",
+        "district": "Pendik",
+        "lat": 40.9721918158466,
+        "lon": 29.011757717095314
+      },
+      "device": {
+        "scanner_id": "SCN-3062",
+        "firmware": "4.18.2",
+        "battery_pct": 18
+      },
+      "raw_scan": {
+        "barcode": "SHP-700407-2",
+        "symbology": "CODE128",
+        "read_ms": 194,
+        "retries": 2
+      },
+      "courier": {
+        "courier_id": "CR-397",
+        "route_id": "RT-79"
+      }
+    },
+    {
+      "event_id": "EV-SHP-700407-3",
+      "status": "attempt_failed",
+      "reason": "refused_by_recipient",
+      "at": "2026-12-19T05:00:00.000Z",
+      "location": {
+        "facility": "HUB-ANATOLIA-2",
+        "district": "Kartal",
+        "lat": 40.994792552432045,
+        "lon": 29.193887495109813
+      },
+      "device": {
+        "scanner_id": "SCN-1500",
+        "firmware": "4.18.2",
+        "battery_pct": 64
+      },
+      "raw_scan": {
+        "barcode": "SHP-700407-3",
+        "symbology": "CODE128",
+        "read_ms": 2,
+        "retries": 2
+      },
+      "courier": {
+        "courier_id": "CR-200",
+        "route_id": "RT-45"
+      }
+    }
+  ],
+  "SHP-700444": [
+    {
+      "event_id": "EV-SHP-700444-0",
+      "status": "picked_up",
+      "reason": null,
+      "at": "2026-12-15T01:00:00.000Z",
+      "location": {
+        "facility": "HUB-EUROPE-1",
+        "district": "Atasehir",
+        "lat": 40.97913517607376,
+        "lon": 29.005121944611894
+      },
+      "device": {
+        "scanner_id": "SCN-2603",
+        "firmware": "4.18.2",
+        "battery_pct": 53
+      },
+      "raw_scan": {
+        "barcode": "SHP-700444-0",
+        "symbology": "CODE128",
+        "read_ms": 28,
+        "retries": 2
+      },
+      "courier": {
+        "courier_id": "CR-78",
+        "route_id": "RT-40"
+      }
+    },
+    {
+      "event_id": "EV-SHP-700444-1",
+      "status": "arrived_hub",
+      "reason": null,
+      "at": "2026-12-15T12:00:00.000Z",
+      "location": {
+        "facility": "HUB-EUROPE-1",
+        "district": "Kadikoy",
+        "lat": 40.9309264722513,
+        "lon": 29.019661796465517
+      },
+      "device": {
+        "scanner_id": "SCN-9947",
+        "firmware": "4.18.2",
+        "battery_pct": 52
+      },
+      "raw_scan": {
+        "barcode": "SHP-700444-1",
+        "symbology": "CODE128",
+        "read_ms": 108,
+        "retries": 2
+      },
+      "courier": {
+        "courier_id": "CR-313",
+        "route_id": "RT-16"
+      }
+    },
+    {
+      "event_id": "EV-SHP-700444-2",
+      "status": "out_for_delivery",
+      "reason": null,
+      "at": "2026-12-15T15:00:00.000Z",
+      "location": {
+        "facility": "HUB-EUROPE-1",
+        "district": "Besiktas",
+        "lat": 40.999422433273864,
+        "lon": 29.098703960748388
+      },
+      "device": {
+        "scanner_id": "SCN-2873",
+        "firmware": "4.18.2",
+        "battery_pct": 63
+      },
+      "raw_scan": {
+        "barcode": "SHP-700444-2",
+        "symbology": "CODE128",
+        "read_ms": 154,
+        "retries": 0
+      },
+      "courier": {
+        "courier_id": "CR-22",
+        "route_id": "RT-49"
+      }
+    },
+    {
+      "event_id": "EV-SHP-700444-3",
+      "status": "attempt_failed",
+      "reason": "recipient_absent",
+      "at": "2026-12-16T05:00:00.000Z",
+      "location": {
+        "facility": "HUB-ANATOLIA-1",
+        "district": "Besiktas",
+        "lat": 40.93387230623048,
+        "lon": 29.04827016731724
+      },
+      "device": {
+        "scanner_id": "SCN-7372",
+        "firmware": "4.18.2",
+        "battery_pct": 48
+      },
+      "raw_scan": {
+        "barcode": "SHP-700444-3",
+        "symbology": "CODE128",
+        "read_ms": 132,
+        "retries": 1
+      },
+      "courier": {
+        "courier_id": "CR-32",
+        "route_id": "RT-71"
+      }
+    }
+  ],
+  "SHP-700481": [
+    {
+      "event_id": "EV-SHP-700481-0",
+      "status": "picked_up",
+      "reason": null,
+      "at": "2026-12-16T16:00:00.000Z",
+      "location": {
+        "facility": "HUB-EUROPE-1",
+        "district": "Uskudar",
+        "lat": 40.95526362343225,
+        "lon": 29.012800747342407
+      },
+      "device": {
+        "scanner_id": "SCN-559",
+        "firmware": "4.18.2",
+        "battery_pct": 10
+      },
+      "raw_scan": {
+        "barcode": "SHP-700481-0",
+        "symbology": "CODE128",
+        "read_ms": 152,
+        "retries": 2
+      },
+      "courier": {
+        "courier_id": "CR-261",
+        "route_id": "RT-73"
+      }
+    },
+    {
+      "event_id": "EV-SHP-700481-1",
+      "status": "arrived_hub",
+      "reason": null,
+      "at": "2026-12-17T01:00:00.000Z",
+      "location": {
+        "facility": "HUB-ANATOLIA-2",
+        "district": "Kadikoy",
+        "lat": 40.92398876394145,
+        "lon": 29.041812885040418
+      },
+      "device": {
+        "scanner_id": "SCN-1984",
+        "firmware": "4.18.2",
+        "battery_pct": 73
+      },
+      "raw_scan": {
+        "barcode": "SHP-700481-1",
+        "symbology": "CODE128",
+        "read_ms": 169,
+        "retries": 0
+      },
+      "courier": {
+        "courier_id": "CR-291",
+        "route_id": "RT-0"
+      }
+    }
+  ],
+  "SHP-700518": [
+    {
+      "event_id": "EV-SHP-700518-0",
+      "status": "picked_up",
+      "reason": null,
+      "at": "2026-12-16T11:00:00.000Z",
+      "location": {
+        "facility": "HUB-ANATOLIA-2",
+        "district": "Kartal",
+        "lat": 40.95247942889109,
+        "lon": 29.089963486185297
+      },
+      "device": {
+        "scanner_id": "SCN-5952",
+        "firmware": "4.18.2",
+        "battery_pct": 14
+      },
+      "raw_scan": {
+        "barcode": "SHP-700518-0",
+        "symbology": "CODE128",
+        "read_ms": 121,
+        "retries": 1
+      },
+      "courier": {
+        "courier_id": "CR-423",
+        "route_id": "RT-80"
+      }
+    },
+    {
+      "event_id": "EV-SHP-700518-1",
+      "status": "arrived_hub",
+      "reason": null,
+      "at": "2026-12-17T04:00:00.000Z",
+      "location": {
+        "facility": "HUB-ANATOLIA-1",
+        "district": "Kadikoy",
+        "lat": 40.90479577865917,
+        "lon": 29.034158912301063
+      },
+      "device": {
+        "scanner_id": "SCN-535",
+        "firmware": "4.18.2",
+        "battery_pct": 21
+      },
+      "raw_scan": {
+        "barcode": "SHP-700518-1",
+        "symbology": "CODE128",
+        "read_ms": 88,
+        "retries": 0
+      },
+      "courier": {
+        "courier_id": "CR-177",
+        "route_id": "RT-1"
+      }
+    },
+    {
+      "event_id": "EV-SHP-700518-2",
+      "status": "out_for_delivery",
+      "reason": null,
+      "at": "2026-12-17T22:00:00.000Z",
+      "location": {
+        "facility": "HUB-ANATOLIA-1",
+        "district": "Kadikoy",
+        "lat": 40.93816772908904,
+        "lon": 29.125737451808526
+      },
+      "device": {
+        "scanner_id": "SCN-8958",
+        "firmware": "4.18.2",
+        "battery_pct": 32
+      },
+      "raw_scan": {
+        "barcode": "SHP-700518-2",
+        "symbology": "CODE128",
+        "read_ms": 299,
+        "retries": 2
+      },
+      "courier": {
+        "courier_id": "CR-17",
+        "route_id": "RT-70"
+      }
+    },
+    {
+      "event_id": "EV-SHP-700518-3",
+      "status": "attempt_failed",
+      "reason": "recipient_absent",
+      "at": "2026-12-18T03:00:00.000Z",
+      "location": {
+        "facility": "HUB-ANATOLIA-2",
+        "district": "Pendik",
+        "lat": 40.92943092777859,
+        "lon": 29.077334923576565
+      },
+      "device": {
+        "scanner_id": "SCN-8043",
+        "firmware": "4.18.2",
+        "battery_pct": 9
+      },
+      "raw_scan": {
+        "barcode": "SHP-700518-3",
+        "symbology": "CODE128",
+        "read_ms": 217,
+        "retries": 1
+      },
+      "courier": {
+        "courier_id": "CR-167",
+        "route_id": "RT-50"
+      }
+    }
+  ],
+  "SHP-700555": [
+    {
+      "event_id": "EV-SHP-700555-0",
+      "status": "picked_up",
+      "reason": null,
+      "at": "2026-12-15T15:00:00.000Z",
+      "location": {
+        "facility": "HUB-ANATOLIA-1",
+        "district": "Pendik",
+        "lat": 40.9466139976168,
+        "lon": 29.17597981970757
+      },
+      "device": {
+        "scanner_id": "SCN-2830",
+        "firmware": "4.18.2",
+        "battery_pct": 52
+      },
+      "raw_scan": {
+        "barcode": "SHP-700555-0",
+        "symbology": "CODE128",
+        "read_ms": 118,
+        "retries": 0
+      },
+      "courier": {
+        "courier_id": "CR-97",
+        "route_id": "RT-70"
+      }
+    },
+    {
+      "event_id": "EV-SHP-700555-1",
+      "status": "arrived_hub",
+      "reason": null,
+      "at": "2026-12-16T06:00:00.000Z",
+      "location": {
+        "facility": "HUB-EUROPE-1",
+        "district": "Kadikoy",
+        "lat": 40.909546966617924,
+        "lon": 29.176433004299177
+      },
+      "device": {
+        "scanner_id": "SCN-9683",
+        "firmware": "4.18.2",
+        "battery_pct": 46
+      },
+      "raw_scan": {
+        "barcode": "SHP-700555-1",
+        "symbology": "CODE128",
+        "read_ms": 242,
+        "retries": 2
+      },
+      "courier": {
+        "courier_id": "CR-67",
+        "route_id": "RT-48"
+      }
+    },
+    {
+      "event_id": "EV-SHP-700555-2",
+      "status": "out_for_delivery",
+      "reason": null,
+      "at": "2026-12-16T10:00:00.000Z",
+      "location": {
+        "facility": "HUB-EUROPE-1",
+        "district": "Umraniye",
+        "lat": 40.95688464564737,
+        "lon": 29.07680596942082
+      },
+      "device": {
+        "scanner_id": "SCN-5172",
+        "firmware": "4.18.2",
+        "battery_pct": 52
+      },
+      "raw_scan": {
+        "barcode": "SHP-700555-2",
+        "symbology": "CODE128",
+        "read_ms": 234,
+        "retries": 2
+      },
+      "courier": {
+        "courier_id": "CR-77",
+        "route_id": "RT-25"
+      }
+    },
+    {
+      "event_id": "EV-SHP-700555-3",
+      "status": "attempt_failed",
+      "reason": "address_not_found",
+      "at": "2026-12-16T22:00:00.000Z",
+      "location": {
+        "facility": "HUB-EUROPE-1",
+        "district": "Kartal",
+        "lat": 40.90223853504285,
+        "lon": 29.042298001563175
+      },
+      "device": {
+        "scanner_id": "SCN-6412",
+        "firmware": "4.18.2",
+        "battery_pct": 23
+      },
+      "raw_scan": {
+        "barcode": "SHP-700555-3",
+        "symbology": "CODE128",
+        "read_ms": 10,
+        "retries": 0
+      },
+      "courier": {
+        "courier_id": "CR-215",
+        "route_id": "RT-69"
+      }
+    }
+  ],
+  "SHP-700592": [
+    {
+      "event_id": "EV-SHP-700592-0",
+      "status": "picked_up",
+      "reason": null,
+      "at": "2026-12-17T02:00:00.000Z",
+      "location": {
+        "facility": "HUB-ANATOLIA-2",
+        "district": "Kadikoy",
+        "lat": 40.91294563603587,
+        "lon": 29.11685882252641
+      },
+      "device": {
+        "scanner_id": "SCN-3938",
+        "firmware": "4.18.2",
+        "battery_pct": 36
+      },
+      "raw_scan": {
+        "barcode": "SHP-700592-0",
+        "symbology": "CODE128",
+        "read_ms": 44,
+        "retries": 0
+      },
+      "courier": {
+        "courier_id": "CR-210",
+        "route_id": "RT-13"
+      }
+    },
+    {
+      "event_id": "EV-SHP-700592-1",
+      "status": "arrived_hub",
+      "reason": null,
+      "at": "2026-12-18T00:00:00.000Z",
+      "location": {
+        "facility": "HUB-ANATOLIA-1",
+        "district": "Maltepe",
+        "lat": 40.994045637059024,
+        "lon": 29.075264943297952
+      },
+      "device": {
+        "scanner_id": "SCN-1347",
+        "firmware": "4.18.2",
+        "battery_pct": 6
+      },
+      "raw_scan": {
+        "barcode": "SHP-700592-1",
+        "symbology": "CODE128",
+        "read_ms": 140,
+        "retries": 2
+      },
+      "courier": {
+        "courier_id": "CR-4",
+        "route_id": "RT-19"
+      }
+    },
+    {
+      "event_id": "EV-SHP-700592-2",
+      "status": "out_for_delivery",
+      "reason": null,
+      "at": "2026-12-18T14:00:00.000Z",
+      "location": {
+        "facility": "HUB-EUROPE-1",
+        "district": "Uskudar",
+        "lat": 40.97099762614816,
+        "lon": 29.09454214083962
+      },
+      "device": {
+        "scanner_id": "SCN-209",
+        "firmware": "4.18.2",
+        "battery_pct": 86
+      },
+      "raw_scan": {
+        "barcode": "SHP-700592-2",
+        "symbology": "CODE128",
+        "read_ms": 39,
+        "retries": 1
+      },
+      "courier": {
+        "courier_id": "CR-401",
+        "route_id": "RT-83"
+      }
+    },
+    {
+      "event_id": "EV-SHP-700592-3",
+      "status": "attempt_failed",
+      "reason": "recipient_absent",
+      "at": "2026-12-19T04:00:00.000Z",
+      "location": {
+        "facility": "HUB-ANATOLIA-1",
+        "district": "Kadikoy",
+        "lat": 40.958192668319676,
+        "lon": 29.14968322459608
+      },
+      "device": {
+        "scanner_id": "SCN-5831",
+        "firmware": "4.18.2",
+        "battery_pct": 52
+      },
+      "raw_scan": {
+        "barcode": "SHP-700592-3",
+        "symbology": "CODE128",
+        "read_ms": 181,
+        "retries": 0
+      },
+      "courier": {
+        "courier_id": "CR-61",
+        "route_id": "RT-59"
+      }
+    },
+    {
+      "event_id": "EV-SHP-700592-4",
+      "status": "out_for_delivery",
+      "reason": null,
+      "at": "2026-12-19T16:00:00.000Z",
+      "location": {
+        "facility": "HUB-ANATOLIA-2",
+        "district": "Umraniye",
+        "lat": 40.94647276806645,
+        "lon": 29.015745213115586
+      },
+      "device": {
+        "scanner_id": "SCN-7403",
+        "firmware": "4.18.2",
+        "battery_pct": 42
+      },
+      "raw_scan": {
+        "barcode": "SHP-700592-4",
+        "symbology": "CODE128",
+        "read_ms": 268,
+        "retries": 2
+      },
+      "courier": {
+        "courier_id": "CR-141",
+        "route_id": "RT-26"
+      }
+    },
+    {
+      "event_id": "EV-SHP-700592-5",
+      "status": "attempt_failed",
+      "reason": "recipient_absent",
+      "at": "2026-12-20T13:00:00.000Z",
+      "location": {
+        "facility": "HUB-ANATOLIA-1",
+        "district": "Uskudar",
+        "lat": 40.98455849715974,
+        "lon": 29.112183233071118
+      },
+      "device": {
+        "scanner_id": "SCN-2161",
+        "firmware": "4.18.2",
+        "battery_pct": 34
+      },
+      "raw_scan": {
+        "barcode": "SHP-700592-5",
+        "symbology": "CODE128",
+        "read_ms": 85,
+        "retries": 2
+      },
+      "courier": {
+        "courier_id": "CR-490",
+        "route_id": "RT-4"
+      }
+    }
+  ],
+  "SHP-700629": [
+    {
+      "event_id": "EV-SHP-700629-0",
+      "status": "picked_up",
+      "reason": null,
+      "at": "2026-12-18T05:00:00.000Z",
+      "location": {
+        "facility": "HUB-EUROPE-1",
+        "district": "Atasehir",
+        "lat": 40.9185916145565,
+        "lon": 29.06165290698409
+      },
+      "device": {
+        "scanner_id": "SCN-2610",
+        "firmware": "4.18.2",
+        "battery_pct": 20
+      },
+      "raw_scan": {
+        "barcode": "SHP-700629-0",
+        "symbology": "CODE128",
+        "read_ms": 64,
+        "retries": 1
+      },
+      "courier": {
+        "courier_id": "CR-60",
+        "route_id": "RT-42"
+      }
+    },
+    {
+      "event_id": "EV-SHP-700629-1",
+      "status": "arrived_hub",
+      "reason": null,
+      "at": "2026-12-19T02:00:00.000Z",
+      "location": {
+        "facility": "HUB-EUROPE-1",
+        "district": "Besiktas",
+        "lat": 40.92776139550842,
+        "lon": 29.120930911647157
+      },
+      "device": {
+        "scanner_id": "SCN-8645",
+        "firmware": "4.18.2",
+        "battery_pct": 15
+      },
+      "raw_scan": {
+        "barcode": "SHP-700629-1",
+        "symbology": "CODE128",
+        "read_ms": 56,
+        "retries": 2
+      },
+      "courier": {
+        "courier_id": "CR-420",
+        "route_id": "RT-28"
+      }
+    }
+  ],
+  "SHP-700666": [
+    {
+      "event_id": "EV-SHP-700666-0",
+      "status": "picked_up",
+      "reason": null,
+      "at": "2026-12-15T10:00:00.000Z",
+      "location": {
+        "facility": "HUB-ANATOLIA-1",
+        "district": "Pendik",
+        "lat": 40.98480988331139,
+        "lon": 29.189251380367203
+      },
+      "device": {
+        "scanner_id": "SCN-5055",
+        "firmware": "4.18.2",
+        "battery_pct": 38
+      },
+      "raw_scan": {
+        "barcode": "SHP-700666-0",
+        "symbology": "CODE128",
+        "read_ms": 74,
+        "retries": 1
+      },
+      "courier": {
+        "courier_id": "CR-35",
+        "route_id": "RT-56"
+      }
+    },
+    {
+      "event_id": "EV-SHP-700666-1",
+      "status": "arrived_hub",
+      "reason": null,
+      "at": "2026-12-15T22:00:00.000Z",
+      "location": {
+        "facility": "HUB-ANATOLIA-2",
+        "district": "Pendik",
+        "lat": 40.97329335960094,
+        "lon": 29.105993100069462
+      },
+      "device": {
+        "scanner_id": "SCN-605",
+        "firmware": "4.18.2",
+        "battery_pct": 90
+      },
+      "raw_scan": {
+        "barcode": "SHP-700666-1",
+        "symbology": "CODE128",
+        "read_ms": 259,
+        "retries": 2
+      },
+      "courier": {
+        "courier_id": "CR-378",
+        "route_id": "RT-70"
+      }
+    },
+    {
+      "event_id": "EV-SHP-700666-2",
+      "status": "out_for_delivery",
+      "reason": null,
+      "at": "2026-12-16T14:00:00.000Z",
+      "location": {
+        "facility": "HUB-ANATOLIA-2",
+        "district": "Kadikoy",
+        "lat": 40.96881596534513,
+        "lon": 29.036645797500388
+      },
+      "device": {
+        "scanner_id": "SCN-4664",
+        "firmware": "4.18.2",
+        "battery_pct": 88
+      },
+      "raw_scan": {
+        "barcode": "SHP-700666-2",
+        "symbology": "CODE128",
+        "read_ms": 225,
+        "retries": 2
+      },
+      "courier": {
+        "courier_id": "CR-380",
+        "route_id": "RT-53"
+      }
+    },
+    {
+      "event_id": "EV-SHP-700666-3",
+      "status": "attempt_failed",
+      "reason": "address_not_found",
+      "at": "2026-12-17T07:00:00.000Z",
+      "location": {
+        "facility": "HUB-ANATOLIA-1",
+        "district": "Atasehir",
+        "lat": 40.920386126986706,
+        "lon": 29.083258684072643
+      },
+      "device": {
+        "scanner_id": "SCN-415",
+        "firmware": "4.18.2",
+        "battery_pct": 24
+      },
+      "raw_scan": {
+        "barcode": "SHP-700666-3",
+        "symbology": "CODE128",
+        "read_ms": 92,
+        "retries": 1
+      },
+      "courier": {
+        "courier_id": "CR-313",
+        "route_id": "RT-78"
+      }
+    }
+  ],
+  "SHP-700703": [
+    {
+      "event_id": "EV-SHP-700703-0",
+      "status": "picked_up",
+      "reason": null,
+      "at": "2026-12-17T11:00:00.000Z",
+      "location": {
+        "facility": "HUB-EUROPE-1",
+        "district": "Pendik",
+        "lat": 40.94243957654107,
+        "lon": 29.119497655704617
+      },
+      "device": {
+        "scanner_id": "SCN-4128",
+        "firmware": "4.18.2",
+        "battery_pct": 68
+      },
+      "raw_scan": {
+        "barcode": "SHP-700703-0",
+        "symbology": "CODE128",
+        "read_ms": 123,
+        "retries": 1
+      },
+      "courier": {
+        "courier_id": "CR-440",
+        "route_id": "RT-57"
+      }
+    },
+    {
+      "event_id": "EV-SHP-700703-1",
+      "status": "arrived_hub",
+      "reason": null,
+      "at": "2026-12-18T05:00:00.000Z",
+      "location": {
+        "facility": "HUB-ANATOLIA-1",
+        "district": "Kartal",
+        "lat": 40.95291053210385,
+        "lon": 29.054113921197132
+      },
+      "device": {
+        "scanner_id": "SCN-1094",
+        "firmware": "4.18.2",
+        "battery_pct": 86
+      },
+      "raw_scan": {
+        "barcode": "SHP-700703-1",
+        "symbology": "CODE128",
+        "read_ms": 265,
+        "retries": 2
+      },
+      "courier": {
+        "courier_id": "CR-176",
+        "route_id": "RT-33"
+      }
+    },
+    {
+      "event_id": "EV-SHP-700703-2",
+      "status": "out_for_delivery",
+      "reason": null,
+      "at": "2026-12-18T19:00:00.000Z",
+      "location": {
+        "facility": "HUB-ANATOLIA-2",
+        "district": "Kartal",
+        "lat": 40.909150441619566,
+        "lon": 29.124887215998022
+      },
+      "device": {
+        "scanner_id": "SCN-7020",
+        "firmware": "4.18.2",
+        "battery_pct": 75
+      },
+      "raw_scan": {
+        "barcode": "SHP-700703-2",
+        "symbology": "CODE128",
+        "read_ms": 55,
+        "retries": 2
+      },
+      "courier": {
+        "courier_id": "CR-118",
+        "route_id": "RT-6"
+      }
+    },
+    {
+      "event_id": "EV-SHP-700703-3",
+      "status": "attempt_failed",
+      "reason": "address_not_found",
+      "at": "2026-12-18T22:00:00.000Z",
+      "location": {
+        "facility": "HUB-ANATOLIA-1",
+        "district": "Maltepe",
+        "lat": 40.99213475305587,
+        "lon": 29.04687424036674
+      },
+      "device": {
+        "scanner_id": "SCN-9607",
+        "firmware": "4.18.2",
+        "battery_pct": 23
+      },
+      "raw_scan": {
+        "barcode": "SHP-700703-3",
+        "symbology": "CODE128",
+        "read_ms": 28,
+        "retries": 2
+      },
+      "courier": {
+        "courier_id": "CR-58",
+        "route_id": "RT-51"
+      }
+    }
+  ],
+  "SHP-700740": [
+    {
+      "event_id": "EV-SHP-700740-0",
+      "status": "picked_up",
+      "reason": null,
+      "at": "2026-12-16T05:00:00.000Z",
+      "location": {
+        "facility": "HUB-ANATOLIA-2",
+        "district": "Kartal",
+        "lat": 40.96197523246519,
+        "lon": 29.094851844245568
+      },
+      "device": {
+        "scanner_id": "SCN-5662",
+        "firmware": "4.18.2",
+        "battery_pct": 18
+      },
+      "raw_scan": {
+        "barcode": "SHP-700740-0",
+        "symbology": "CODE128",
+        "read_ms": 135,
+        "retries": 0
+      },
+      "courier": {
+        "courier_id": "CR-292",
+        "route_id": "RT-71"
+      }
+    },
+    {
+      "event_id": "EV-SHP-700740-1",
+      "status": "arrived_hub",
+      "reason": null,
+      "at": "2026-12-16T20:00:00.000Z",
+      "location": {
+        "facility": "HUB-EUROPE-1",
+        "district": "Besiktas",
+        "lat": 40.97462811709847,
+        "lon": 29.18044026615098
+      },
+      "device": {
+        "scanner_id": "SCN-9060",
+        "firmware": "4.18.2",
+        "battery_pct": 55
+      },
+      "raw_scan": {
+        "barcode": "SHP-700740-1",
+        "symbology": "CODE128",
+        "read_ms": 241,
+        "retries": 0
+      },
+      "courier": {
+        "courier_id": "CR-111",
+        "route_id": "RT-25"
+      }
+    },
+    {
+      "event_id": "EV-SHP-700740-2",
+      "status": "damage_reported",
+      "reason": "outer_box_crushed",
+      "at": "2026-12-17T02:00:00.000Z",
+      "location": {
+        "facility": "HUB-ANATOLIA-2",
+        "district": "Pendik",
+        "lat": 40.95136659154668,
+        "lon": 29.198802084615455
+      },
+      "device": {
+        "scanner_id": "SCN-4354",
+        "firmware": "4.18.2",
+        "battery_pct": 56
+      },
+      "raw_scan": {
+        "barcode": "SHP-700740-2",
+        "symbology": "CODE128",
+        "read_ms": 53,
+        "retries": 0
+      },
+      "courier": {
+        "courier_id": "CR-121",
+        "route_id": "RT-81"
+      }
+    }
+  ],
+  "SHP-700777": [
+    {
+      "event_id": "EV-SHP-700777-0",
+      "status": "picked_up",
+      "reason": null,
+      "at": "2026-12-15T00:00:00.000Z",
+      "location": {
+        "facility": "HUB-ANATOLIA-2",
+        "district": "Kartal",
+        "lat": 40.92790854112245,
+        "lon": 29.176037291483954
+      },
+      "device": {
+        "scanner_id": "SCN-5990",
+        "firmware": "4.18.2",
+        "battery_pct": 84
+      },
+      "raw_scan": {
+        "barcode": "SHP-700777-0",
+        "symbology": "CODE128",
+        "read_ms": 87,
+        "retries": 2
+      },
+      "courier": {
+        "courier_id": "CR-425",
+        "route_id": "RT-25"
+      }
+    },
+    {
+      "event_id": "EV-SHP-700777-1",
+      "status": "arrived_hub",
+      "reason": null,
+      "at": "2026-12-15T08:00:00.000Z",
+      "location": {
+        "facility": "HUB-EUROPE-1",
+        "district": "Umraniye",
+        "lat": 40.985386310215105,
+        "lon": 29.143235200177877
+      },
+      "device": {
+        "scanner_id": "SCN-939",
+        "firmware": "4.18.2",
+        "battery_pct": 67
+      },
+      "raw_scan": {
+        "barcode": "SHP-700777-1",
+        "symbology": "CODE128",
+        "read_ms": 78,
+        "retries": 0
+      },
+      "courier": {
+        "courier_id": "CR-231",
+        "route_id": "RT-0"
+      }
+    }
+  ],
+  "SHP-700814": [
+    {
+      "event_id": "EV-SHP-700814-0",
+      "status": "picked_up",
+      "reason": null,
+      "at": "2026-12-14T23:00:00.000Z",
+      "location": {
+        "facility": "HUB-EUROPE-1",
+        "district": "Atasehir",
+        "lat": 40.95122129584197,
+        "lon": 29.102136303298174
+      },
+      "device": {
+        "scanner_id": "SCN-3872",
+        "firmware": "4.18.2",
+        "battery_pct": 0
+      },
+      "raw_scan": {
+        "barcode": "SHP-700814-0",
+        "symbology": "CODE128",
+        "read_ms": 41,
+        "retries": 0
+      },
+      "courier": {
+        "courier_id": "CR-52",
+        "route_id": "RT-10"
+      }
+    },
+    {
+      "event_id": "EV-SHP-700814-1",
+      "status": "arrived_hub",
+      "reason": null,
+      "at": "2026-12-15T02:00:00.000Z",
+      "location": {
+        "facility": "HUB-ANATOLIA-2",
+        "district": "Uskudar",
+        "lat": 40.90625280789099,
+        "lon": 29.157323115924374
+      },
+      "device": {
+        "scanner_id": "SCN-5336",
+        "firmware": "4.18.2",
+        "battery_pct": 58
+      },
+      "raw_scan": {
+        "barcode": "SHP-700814-1",
+        "symbology": "CODE128",
+        "read_ms": 249,
+        "retries": 2
+      },
+      "courier": {
+        "courier_id": "CR-309",
+        "route_id": "RT-77"
+      }
+    },
+    {
+      "event_id": "EV-SHP-700814-2",
+      "status": "out_for_delivery",
+      "reason": null,
+      "at": "2026-12-15T23:00:00.000Z",
+      "location": {
+        "facility": "HUB-ANATOLIA-2",
+        "district": "Atasehir",
+        "lat": 40.951496465480886,
+        "lon": 29.155622739437966
+      },
+      "device": {
+        "scanner_id": "SCN-9377",
+        "firmware": "4.18.2",
+        "battery_pct": 74
+      },
+      "raw_scan": {
+        "barcode": "SHP-700814-2",
+        "symbology": "CODE128",
+        "read_ms": 18,
+        "retries": 2
+      },
+      "courier": {
+        "courier_id": "CR-305",
+        "route_id": "RT-0"
+      }
+    },
+    {
+      "event_id": "EV-SHP-700814-3",
+      "status": "attempt_failed",
+      "reason": "recipient_absent",
+      "at": "2026-12-16T09:00:00.000Z",
+      "location": {
+        "facility": "HUB-EUROPE-1",
+        "district": "Kadikoy",
+        "lat": 40.913631348218765,
+        "lon": 29.087001286959275
+      },
+      "device": {
+        "scanner_id": "SCN-3219",
+        "firmware": "4.18.2",
+        "battery_pct": 75
+      },
+      "raw_scan": {
+        "barcode": "SHP-700814-3",
+        "symbology": "CODE128",
+        "read_ms": 108,
+        "retries": 2
+      },
+      "courier": {
+        "courier_id": "CR-203",
+        "route_id": "RT-82"
+      }
+    }
+  ],
+  "SHP-700851": [
+    {
+      "event_id": "EV-SHP-700851-0",
+      "status": "picked_up",
+      "reason": null,
+      "at": "2026-12-15T14:00:00.000Z",
+      "location": {
+        "facility": "HUB-ANATOLIA-1",
+        "district": "Pendik",
+        "lat": 40.99567057606764,
+        "lon": 29.17847157609649
+      },
+      "device": {
+        "scanner_id": "SCN-2370",
+        "firmware": "4.18.2",
+        "battery_pct": 53
+      },
+      "raw_scan": {
+        "barcode": "SHP-700851-0",
+        "symbology": "CODE128",
+        "read_ms": 244,
+        "retries": 0
+      },
+      "courier": {
+        "courier_id": "CR-151",
+        "route_id": "RT-79"
+      }
+    },
+    {
+      "event_id": "EV-SHP-700851-1",
+      "status": "arrived_hub",
+      "reason": null,
+      "at": "2026-12-16T03:00:00.000Z",
+      "location": {
+        "facility": "HUB-ANATOLIA-2",
+        "district": "Besiktas",
+        "lat": 40.94896668817382,
+        "lon": 29.000478660222143
+      },
+      "device": {
+        "scanner_id": "SCN-9455",
+        "firmware": "4.18.2",
+        "battery_pct": 88
+      },
+      "raw_scan": {
+        "barcode": "SHP-700851-1",
+        "symbology": "CODE128",
+        "read_ms": 257,
+        "retries": 1
+      },
+      "courier": {
+        "courier_id": "CR-8",
+        "route_id": "RT-70"
+      }
+    },
+    {
+      "event_id": "EV-SHP-700851-2",
+      "status": "damage_reported",
+      "reason": "outer_box_crushed",
+      "at": "2026-12-16T19:00:00.000Z",
+      "location": {
+        "facility": "HUB-ANATOLIA-2",
+        "district": "Pendik",
+        "lat": 40.92642679195851,
+        "lon": 29.15898307519965
+      },
+      "device": {
+        "scanner_id": "SCN-7522",
+        "firmware": "4.18.2",
+        "battery_pct": 80
+      },
+      "raw_scan": {
+        "barcode": "SHP-700851-2",
+        "symbology": "CODE128",
+        "read_ms": 0,
+        "retries": 0
+      },
+      "courier": {
+        "courier_id": "CR-119",
+        "route_id": "RT-74"
+      }
+    }
+  ],
+  "SHP-700888": [
+    {
+      "event_id": "EV-SHP-700888-0",
+      "status": "picked_up",
+      "reason": null,
+      "at": "2026-12-14T14:00:00.000Z",
+      "location": {
+        "facility": "HUB-EUROPE-1",
+        "district": "Kartal",
+        "lat": 40.95165918204002,
+        "lon": 29.047183925891296
+      },
+      "device": {
+        "scanner_id": "SCN-3572",
+        "firmware": "4.18.2",
+        "battery_pct": 72
+      },
+      "raw_scan": {
+        "barcode": "SHP-700888-0",
+        "symbology": "CODE128",
+        "read_ms": 145,
+        "retries": 0
+      },
+      "courier": {
+        "courier_id": "CR-487",
+        "route_id": "RT-28"
+      }
+    },
+    {
+      "event_id": "EV-SHP-700888-1",
+      "status": "arrived_hub",
+      "reason": null,
+      "at": "2026-12-14T17:00:00.000Z",
+      "location": {
+        "facility": "HUB-EUROPE-1",
+        "district": "Besiktas",
+        "lat": 40.96380302363541,
+        "lon": 29.103047055471688
+      },
+      "device": {
+        "scanner_id": "SCN-2360",
+        "firmware": "4.18.2",
+        "battery_pct": 28
+      },
+      "raw_scan": {
+        "barcode": "SHP-700888-1",
+        "symbology": "CODE128",
+        "read_ms": 133,
+        "retries": 2
+      },
+      "courier": {
+        "courier_id": "CR-228",
+        "route_id": "RT-15"
+      }
+    },
+    {
+      "event_id": "EV-SHP-700888-2",
+      "status": "damage_reported",
+      "reason": "outer_box_crushed",
+      "at": "2026-12-15T12:00:00.000Z",
+      "location": {
+        "facility": "HUB-EUROPE-1",
+        "district": "Besiktas",
+        "lat": 40.929128852207214,
+        "lon": 29.052654019137844
+      },
+      "device": {
+        "scanner_id": "SCN-8920",
+        "firmware": "4.18.2",
+        "battery_pct": 79
+      },
+      "raw_scan": {
+        "barcode": "SHP-700888-2",
+        "symbology": "CODE128",
+        "read_ms": 196,
+        "retries": 2
+      },
+      "courier": {
+        "courier_id": "CR-201",
+        "route_id": "RT-76"
+      }
+    }
+  ]
+}
