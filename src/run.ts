@@ -14,6 +14,11 @@ await Sentry.startSpan({ op: 'function', name: `morning-triage ${day}` }, async 
     const r = await triage(id);
     results.push(r);
     console.log(`${id}  steps=${r.steps} in=${r.input_tokens} out=${r.output_tokens} ${r.ms}ms retries=${r.retries} ${(r.error ?? "").slice(0, 120)} ${JSON.stringify(r.tool_calls)}`);
+    // v3: once the model's quota is gone, every remaining run would fail the same way.
+    if (r.error_type === 'quota_exhausted') {
+      console.log(`model quota exhausted: stopping with ${queue.length - results.length} shipments left for a person`);
+      break;
+    }
   }
 });
 saveOutbox();
