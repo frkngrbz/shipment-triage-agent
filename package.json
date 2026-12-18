@@ -8,6 +8,7 @@
   "scripts": {
     "data": "node scripts/gen-data.ts",
     "triage": "node --import ./src/instrument.ts src/run.ts",
+    "desk": "node scripts/render-desk.ts",
     "test": "node --test"
   },
   "dependencies": {
