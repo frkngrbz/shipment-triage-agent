@@ -2,3 +2,4 @@ node_modules/
 outbox/*
 !outbox/.gitkeep
 .env
+runs/
