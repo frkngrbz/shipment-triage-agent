@@ -45,7 +45,7 @@ test('renders sorted tickets, escaped drafts and the newest run summary', (t) =>
   assert.match(html, /Draft, not sent <span>sms&lt;&amp; \/ en&quot;<\/span>/);
   assert.match(html, /Hello &lt;customer&gt; &amp; goodbye\nSecond line/);
   assert.match(html, /Another draft/);
-  assert.doesNotMatch(html, /<script>/);
+  assert.equal(html.includes('<script>'), false);
   assert.match(html, /Release v&lt;&amp; · 3 runs · 1 failed runs · 123 input tokens · 45 output tokens · 678 ms total/);
   assert.doesNotMatch(html, /Release old/);
 });
