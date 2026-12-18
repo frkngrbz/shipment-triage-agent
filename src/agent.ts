@@ -9,6 +9,30 @@ const MODEL = process.env.TRIAGE_MODEL ?? 'gemini-3.5-flash-lite';
 const MAX_STEPS = Number(process.env.TRIAGE_MAX_STEPS ?? 12);
 const ai = new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY ?? 'injected-by-proxy' });
 
+// v2: the free tier allows 15 requests per minute per model. v1 fired calls as
+// fast as it could and 21 of 24 runs died on HTTP 429. Pace calls, and when a
+// 429 still happens, wait for the retry delay the API returns.
+const MIN_GAP_MS = Number(process.env.TRIAGE_MIN_GAP_MS ?? 4200);
+const MAX_RETRIES = 3;
+let nextSlot = 0;
+const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
+async function paced<T>(call: () => Promise<T>, onRetry: (n: number, waitMs: number) => void): Promise<T> {
+  for (let attempt = 0; ; attempt++) {
+    const wait = Math.max(0, nextSlot - Date.now());
+    nextSlot = Math.max(nextSlot, Date.now()) + MIN_GAP_MS;
+    if (wait) await sleep(wait);
+    try {
+      return await call();
+    } catch (e: any) {
+      if (e?.status !== 429 || attempt >= MAX_RETRIES) throw e;
+      const hinted = /retry in ([\d.]+)s/i.exec(String(e.message))?.[1];
+      const waitMs = Math.ceil((hinted ? Number(hinted) : 30) * 1000);
+      onRetry(attempt + 1, waitMs);
+      nextSlot = Date.now() + waitMs;
+    }
+  }
+}
+
 const SYSTEM = `You are the morning exception desk for a last-mile delivery operation.
 For the shipment you are given, look up what you need, decide one next action, and record it with create_ticket.
 If the customer needs to hear from us, save a short draft with draft_customer_message in the customer's language and preferred channel.
@@ -16,10 +40,10 @@ Rules: damaged goods get open_damage_claim; two or more failed attempts get cont
 address problems get contact_customer; refused parcels get return_to_sender; parcels with no movement for 48h get escalate_to_hub.
 Express service is at least p2. Finish with one sentence saying what you decided and why.`;
 
-export type RunStats = { shipment_id: string; steps: number; tool_calls: Record<string, number>; input_tokens: number; output_tokens: number; ms: number; final: string; error?: string };
+export type RunStats = { shipment_id: string; steps: number; tool_calls: Record<string, number>; input_tokens: number; output_tokens: number; ms: number; final: string; retries: number; error?: string };
 
 export async function triage(shipment_id: string): Promise<RunStats> {
-  const stats: RunStats = { shipment_id, steps: 0, tool_calls: {}, input_tokens: 0, output_tokens: 0, ms: 0, final: '' };
+  const stats: RunStats = { shipment_id, steps: 0, tool_calls: {}, input_tokens: 0, output_tokens: 0, ms: 0, final: '', retries: 0 };
   const t0 = Date.now();
   return Sentry.startSpan({
     op: 'gen_ai.invoke_agent', name: `invoke_agent ${AGENT}`,
@@ -29,10 +53,10 @@ export async function triage(shipment_id: string): Promise<RunStats> {
     try {
       while (stats.steps < MAX_STEPS) {
         stats.steps++;
-        const res = await ai.models.generateContent({
+        const res = await paced(() => ai.models.generateContent({
           model: MODEL, contents,
           config: { systemInstruction: SYSTEM, tools: [{ functionDeclarations: declarations }], temperature: 0.2 },
-        });
+        }), (n, waitMs) => { stats.retries++; agentSpan.setAttribute('agent.rate_limit_retries', stats.retries); console.log(`  429 on ${shipment_id}, retry ${n} in ${waitMs}ms`); });
         stats.input_tokens += res.usageMetadata?.promptTokenCount ?? 0;
         stats.output_tokens += (res.usageMetadata?.candidatesTokenCount ?? 0) + (res.usageMetadata?.thoughtsTokenCount ?? 0);
         const calls = res.functionCalls ?? [];

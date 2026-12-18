@@ -13,7 +13,7 @@ await Sentry.startSpan({ op: 'function', name: `morning-triage ${day}` }, async 
     Sentry.setConversationId(`triage-${day}-${id}`);
     const r = await triage(id);
     results.push(r);
-    console.log(`${id}  steps=${r.steps} in=${r.input_tokens} out=${r.output_tokens} ${r.ms}ms ${r.error ?? ''} ${JSON.stringify(r.tool_calls)}`);
+    console.log(`${id}  steps=${r.steps} in=${r.input_tokens} out=${r.output_tokens} ${r.ms}ms retries=${r.retries} ${(r.error ?? "").slice(0, 120)} ${JSON.stringify(r.tool_calls)}`);
   }
 });
 saveOutbox();

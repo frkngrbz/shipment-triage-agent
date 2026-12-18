@@ -23,7 +23,9 @@ test('lookup tools return the requested records', () => {
   assert.ok(tracking[shipmentId]);
   assert.ok(customers[customerRef]);
   assert.deepEqual(handlers.get_shipment({ shipment_id: shipmentId }), shipment);
-  assert.deepEqual(handlers.get_tracking({ shipment_id: shipmentId }), { events: tracking[shipmentId] });
+  assert.deepEqual(handlers.get_tracking({ shipment_id: shipmentId }), {
+    events: tracking[shipmentId].map((e: any) => ({ status: e.status, reason: e.reason, at: e.at, facility: e.location.facility })),
+  });
   assert.deepEqual(handlers.get_customer({ customer_ref: customerRef }), customers[customerRef]);
   assert.deepEqual(handlers.check_address({ shipment_id: shipmentId }), { valid: true });
 });
@@ -38,6 +40,10 @@ for (const [name, args] of [
     assert.throws(() => handlers[name](args), (error) => error instanceof ToolError && error.type === 'not_found');
   });
 }
+
+test('get_customer explains a shipment id passed as customer_ref', () => {
+  assert.throws(() => handlers.get_customer({ customer_ref: shipmentId }), (error) => error instanceof ToolError && error.type === 'wrong_id_kind');
+});
 
 test('check_address reports an unvalidated address', () => {
   const shipment = shipments.find((s: { shipment_id: string }) => s.shipment_id === 'SHP-700185');

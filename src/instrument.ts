@@ -7,6 +7,7 @@ Sentry.init({
   environment: process.env.SENTRY_ENVIRONMENT ?? 'local',
   release: process.env.TRIAGE_RELEASE ?? 'triage@v1',
   tracesSampleRate: 1.0,
+  debug: process.env.SENTRY_DEBUG === '1',
   // Synthetic data only, so prompts and responses can be recorded for debugging.
   dataCollection: { genAI: { inputs: true, outputs: true } },
 });

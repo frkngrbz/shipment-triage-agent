@@ -24,8 +24,8 @@ export const declarations: FunctionDeclaration[] = [
     parameters: { type: Type.OBJECT, properties: { shipment_id: { type: Type.STRING } }, required: ['shipment_id'] } },
   { name: 'get_tracking', description: 'Carrier tracking events for a shipment, oldest first.',
     parameters: { type: Type.OBJECT, properties: { shipment_id: { type: Type.STRING } }, required: ['shipment_id'] } },
-  { name: 'get_customer', description: 'Contact preferences and recent exception history for a customer.',
-    parameters: { type: Type.OBJECT, properties: { customer_ref: { type: Type.STRING } }, required: ['customer_ref'] } },
+  { name: 'get_customer', description: 'Contact preferences and recent exception history for a customer. Takes the customer_ref from get_shipment (looks like C-1234), not a shipment id.',
+    parameters: { type: Type.OBJECT, properties: { customer_ref: { type: Type.STRING, description: 'Customer reference such as C-1234, from the get_shipment result.' } }, required: ['customer_ref'] } },
   { name: 'check_address', description: 'Address validation result for a shipment.',
     parameters: { type: Type.OBJECT, properties: { shipment_id: { type: Type.STRING } }, required: ['shipment_id'] } },
   { name: 'create_ticket', description: 'Record the decided next action for the shipment. Call exactly once per shipment.',
@@ -53,9 +53,16 @@ const findShipment = (id: string) => {
 
 export const handlers: Record<string, (a: any) => unknown> = {
   get_shipment: ({ shipment_id }) => findShipment(shipment_id),
-  get_tracking: ({ shipment_id }) => { findShipment(shipment_id); return { events: tracking[shipment_id] }; },
+  // v2: the carrier payload carries device, GPS and raw-scan metadata on every
+  // event. The decision needs status, reason, time and place only.
+  get_tracking: ({ shipment_id }) => {
+    findShipment(shipment_id);
+    if (process.env.TRIAGE_FULL_TRACKING === '1') return { events: tracking[shipment_id] };
+    return { events: tracking[shipment_id].map((e) => ({ status: e.status, reason: e.reason, at: e.at, facility: e.location.facility })) };
+  },
   get_customer: ({ customer_ref }) => {
     const c = customers[customer_ref];
+    if (!c && /^SHP-/.test(customer_ref)) throw new ToolError('wrong_id_kind', `${customer_ref} is a shipment id; call get_shipment and use its customer_ref`);
     if (!c) throw new ToolError('not_found', `no customer ${customer_ref}`);
     return c;
   },
