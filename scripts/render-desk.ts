@@ -21,6 +21,7 @@ const escape = (value: unknown) => String(value ?? '').replace(/[&<>"']/g, (char
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
 })[char]!);
 const shipmentById = new Map(shipments.map((shipment) => [shipment.shipment_id, shipment]));
+const label = (value: string) => value.replaceAll('_', ' ').toLowerCase();
 const actionCounts = new Map<string, number>();
 for (const ticket of tickets) actionCounts.set(ticket.action, (actionCounts.get(ticket.action) ?? 0) + 1);
 const priorities: Record<string, number> = { p1: 0, p2: 1, p3: 2 };
@@ -31,8 +32,8 @@ const rows = sortedTickets.map((ticket) => {
   const drafts = messages.filter((message) => message.shipment_id === ticket.shipment_id);
   return `<tr>
         <td>${escape(ticket.shipment_id)}</td>
-        <td>${escape(shipmentById.get(ticket.shipment_id)?.exception_code ?? 'Unknown')}</td>
-        <td>${escape(ticket.action)}</td>
+        <td>${escape(label(shipmentById.get(ticket.shipment_id)?.exception_code ?? 'Unknown'))}</td>
+        <td>${escape(label(ticket.action))}</td>
         <td${ticket.priority === 'p1' ? ' class="p1"' : ''}>${escape(ticket.priority)}</td>
         <td>${escape(ticket.reason)}</td>
       </tr>${drafts.map((draft) => `
@@ -50,7 +51,7 @@ const html = `<!doctype html>
   body { margin: 0; color: #161616; background: #fff; font: 15px/1.45 system-ui, sans-serif; }
   main { max-width: 1440px; margin: 0 auto; padding: 48px 56px 64px; }
   header { border-top: 4px solid #1f4fd1; padding-top: 20px; }
-  .eyebrow, th, .draft-label { text-transform: uppercase; letter-spacing: .08em; font-size: 11px; font-weight: 700; }
+  .eyebrow, th, .draft-label { letter-spacing: .01em; font-size: 13px; font-weight: 600; }
   .eyebrow { color: #1f4fd1; margin: 0 0 12px; }
   h1 { font-size: 48px; line-height: 1; letter-spacing: -.04em; margin: 0 0 24px; }
   .counts { display: flex; flex-wrap: wrap; gap: 8px 28px; border-top: 1px solid #161616; padding: 16px 0 24px; }
@@ -59,6 +60,7 @@ const html = `<!doctype html>
   table { width: 100%; border-collapse: collapse; text-align: left; }
   th { color: #555; border-bottom: 1px solid #161616; padding: 12px 16px 12px 0; }
   td { border-bottom: 1px solid #ddd; padding: 16px 16px 16px 0; vertical-align: top; overflow-wrap: anywhere; }
+  tbody td:nth-child(-n+4) { white-space: nowrap; overflow-wrap: normal; }
   th:last-child, td:last-child { padding-right: 0; }
   .p1 { color: #b3261e; font-weight: 700; }
   .draft td { padding: 16px 24px; background: #f5f6f9; }
@@ -74,7 +76,7 @@ const html = `<!doctype html>
   <header>
     <p class="eyebrow">${escape(day)}</p>
     <h1>Exception desk</h1>
-    <div class="counts"><span><strong>${escape(shipments.length)}</strong> shipments</span><span><strong>${escape(tickets.length)}</strong> tickets</span>${[...actionCounts].map(([action, count]) => `<span><strong>${escape(count)}</strong> ${escape(action)}</span>`).join('')}<span><strong>${escape(messages.length)}</strong> drafts</span></div>
+    <div class="counts"><span><strong>${escape(shipments.length)}</strong> shipments</span><span><strong>${escape(tickets.length)}</strong> tickets</span>${[...actionCounts].map(([action, count]) => `<span><strong>${escape(count)}</strong> ${escape(label(action))}</span>`).join('')}<span><strong>${escape(messages.length)}</strong> drafts</span></div>
   </header>
   <div class="table-wrap"><table>
     <thead><tr><th>Shipment ID</th><th>Exception code</th><th>Action</th><th>Priority</th><th>Reason</th></tr></thead>

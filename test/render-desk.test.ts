@@ -39,7 +39,7 @@ test('renders sorted tickets, escaped drafts and the newest run summary', (t) =>
   assert.ok(html.indexOf('SHP-1&lt;&amp;') < html.indexOf('SHP-2'));
   assert.ok(html.indexOf('SHP-2') < html.indexOf('SHP-3'));
   for (const id of ['SHP-1&lt;&amp;', 'SHP-2', 'SHP-3']) assert.ok(html.includes(id));
-  assert.match(html, /CODE&lt;&amp;/);
+  assert.match(html, /code&lt;&amp;/i);
   assert.match(html, /&lt;script&gt;alert\(&quot;x&quot;\)&lt;\/script&gt;/);
   assert.match(html, /Customer&#39;s request/);
   assert.match(html, /Draft, not sent <span>sms&lt;&amp; \/ en&quot;<\/span>/);
