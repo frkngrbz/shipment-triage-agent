@@ -8,6 +8,7 @@
   "scripts": {
     "data": "node scripts/gen-data.ts",
     "triage": "node --import ./src/instrument.ts src/run.ts",
+    "compare": "node scripts/compare-runs.ts",
     "test": "node --test"
   },
   "dependencies": {
