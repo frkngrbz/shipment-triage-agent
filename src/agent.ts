@@ -24,9 +24,10 @@ async function paced<T>(call: () => Promise<T>, onRetry: (n: number, waitMs: num
     try {
       return await call();
     } catch (e: any) {
-      if (e?.status !== 429 || attempt >= MAX_RETRIES) throw e;
+      // v3: v2's traces showed a 503 "high demand" ending a run; treat it like a 429.
+      if (![429, 503].includes(e?.status) || attempt >= MAX_RETRIES) throw e;
       const hinted = /retry in ([\d.]+)s/i.exec(String(e.message))?.[1];
-      const waitMs = Math.ceil((hinted ? Number(hinted) : 30) * 1000);
+      const waitMs = Math.ceil((hinted ? Number(hinted) : e.status === 503 ? 10 * (attempt + 1) : 30) * 1000);
       onRetry(attempt + 1, waitMs);
       nextSlot = Date.now() + waitMs;
     }
@@ -56,7 +57,7 @@ export async function triage(shipment_id: string): Promise<RunStats> {
         const res = await paced(() => ai.models.generateContent({
           model: MODEL, contents,
           config: { systemInstruction: SYSTEM, tools: [{ functionDeclarations: declarations }], temperature: 0.2 },
-        }), (n, waitMs) => { stats.retries++; agentSpan.setAttribute('agent.rate_limit_retries', stats.retries); console.log(`  429 on ${shipment_id}, retry ${n} in ${waitMs}ms`); });
+        }), (n, waitMs) => { stats.retries++; agentSpan.setAttribute('agent.rate_limit_retries', stats.retries); console.log(`  rate/availability error on ${shipment_id}, retry ${n} in ${waitMs}ms`); });
         stats.input_tokens += res.usageMetadata?.promptTokenCount ?? 0;
         stats.output_tokens += (res.usageMetadata?.candidatesTokenCount ?? 0) + (res.usageMetadata?.thoughtsTokenCount ?? 0);
         const calls = res.functionCalls ?? [];
