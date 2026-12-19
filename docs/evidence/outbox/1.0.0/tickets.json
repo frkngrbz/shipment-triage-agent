@@ -1,0 +1,65 @@
+[
+  {
+    "shipment_id": "SHP-700037",
+    "action": "open_damage_claim",
+    "priority": "p3",
+    "reason": "Shipment reported as damaged with outer box crushed at hub delivery check.",
+    "created_at": "2026-12-18T12:17:43.950Z"
+  },
+  {
+    "priority": "p3",
+    "reason": "Shipment was refused by the recipient.",
+    "shipment_id": "SHP-700074",
+    "action": "return_to_sender",
+    "created_at": "2026-12-18T12:17:53.782Z"
+  },
+  {
+    "action": "open_damage_claim",
+    "shipment_id": "SHP-700111",
+    "priority": "p3",
+    "reason": "Parcel reported as damaged (outer_box_crushed) at facility HUB-EUROPE-1.",
+    "created_at": "2026-12-18T12:18:00.069Z"
+  },
+  {
+    "priority": "p2",
+    "action": "contact_customer",
+    "reason": "Two failed delivery attempts due to recipient absent on an express shipment; contacting customer before the third attempt per rule.",
+    "shipment_id": "SHP-700148",
+    "created_at": "2026-12-18T12:18:04.768Z"
+  },
+  {
+    "reason": "Shipment reported with damaged goods (outer_box_crushed) on express service.",
+    "action": "open_damage_claim",
+    "priority": "p2",
+    "shipment_id": "SHP-700259",
+    "created_at": "2026-12-18T12:18:22.862Z"
+  },
+  {
+    "reason": "Shipment has two failed delivery attempts due to recipient absent, so customer must be contacted before a third attempt.",
+    "shipment_id": "SHP-700592",
+    "priority": "p3",
+    "action": "contact_customer",
+    "created_at": "2026-12-18T12:18:39.343Z"
+  },
+  {
+    "action": "contact_customer",
+    "reason": "Address problem: building number not found on street",
+    "priority": "p3",
+    "shipment_id": "SHP-700666",
+    "created_at": "2026-12-18T12:19:08.200Z"
+  },
+  {
+    "reason": "Address problem: building number not found on street",
+    "priority": "p3",
+    "action": "contact_customer",
+    "shipment_id": "SHP-700703",
+    "created_at": "2026-12-18T12:19:20.345Z"
+  },
+  {
+    "reason": "Shipment has been reported as damaged (outer_box_crushed) at the hub.",
+    "action": "open_damage_claim",
+    "shipment_id": "SHP-700888",
+    "priority": "p3",
+    "created_at": "2026-12-18T12:19:46.887Z"
+  }
+]

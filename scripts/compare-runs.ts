@@ -73,7 +73,7 @@ function printTable(headers: string[], rows: (string | number | null)[][]) {
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {
-  const directory = 'runs';
+  const directory = process.argv[2] ?? 'runs';
   let names: string[];
   try {
     names = readdirSync(directory).filter((name) => name.endsWith('.json'));

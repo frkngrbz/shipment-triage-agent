@@ -1,0 +1,93 @@
+[
+  {
+    "language": "en",
+    "shipment_id": "SHP-700037",
+    "text": "Hello, this is regarding your shipment SHP-700037. We have noted that the items arrived damaged, and we have opened a damage claim for you to resolve this as quickly as possible.",
+    "channel": "phone_script",
+    "status": "draft"
+  },
+  {
+    "text": "Sayın Müşterimiz, SHP-700111 numaralı gönderinizde hasar tespiti yapılmış olup, tarafınız için hasar talebi (damage claim) açılmıştır. En kısa sürede sizinle iletişime geçilecektir.",
+    "channel": "email",
+    "language": "tr",
+    "shipment_id": "SHP-700111",
+    "status": "draft"
+  },
+  {
+    "language": "en",
+    "channel": "phone_script",
+    "text": "Hello, this is regarding your express shipment SHP-700148 in Besiktas. We have missed you on two delivery attempts due to absence. Please let us know the best time to redeliver or if you prefer to reschedule.",
+    "shipment_id": "SHP-700148",
+    "status": "draft"
+  },
+  {
+    "text": "Dear Customer, we attempted to deliver your express shipment SHP-700185 in Besiktas, but the courier could not locate the building number (building number not found on street). Please reply with your correct building or street details so we can complete your delivery.",
+    "shipment_id": "SHP-700185",
+    "language": "en",
+    "channel": "email",
+    "status": "draft"
+  },
+  {
+    "channel": "phone_script",
+    "language": "tr",
+    "shipment_id": "SHP-700259",
+    "text": "Sayın Müşterimiz, SHP-700259 numaralı gönderinizde hasar tespiti yapılmış olup hasar hasar talebi açılmıştır. En kısa sürede sizinle iletişime geçeceğiz.",
+    "status": "draft"
+  },
+  {
+    "shipment_id": "SHP-700370",
+    "language": "tr",
+    "text": "Sayın Müşterimiz, SHP-700370 numaralı gönderiniz için 2 başarısız teslimat denemesi yapılmıştır. Teslimatı planlamak veya bilgi almak için lütfen bizimle iletişime geçin.",
+    "channel": "sms",
+    "status": "draft"
+  },
+  {
+    "language": "tr",
+    "shipment_id": "SHP-700555",
+    "channel": "phone_script",
+    "text": "Merhaba, SHP-700555 numaralı gönderiniz adres yetersizliği nedeniyle teslim edilemedi. Doğru adres bilgilerini teyit etmek için aradık.",
+    "status": "draft"
+  },
+  {
+    "channel": "phone_script",
+    "language": "en",
+    "text": "Hello, we have attempted delivery for your shipment SHP-700592 twice without success because the recipient was absent. We need to confirm your availability or preferred delivery instructions before attempting a third delivery.",
+    "shipment_id": "SHP-700592",
+    "status": "draft"
+  },
+  {
+    "language": "tr",
+    "channel": "email",
+    "shipment_id": "SHP-700666",
+    "text": "Sayın Müşterimiz, SHP-700666 numaralı gönderiniz adres yetersizliği nedeniyle teslim edilememiştir. Bina numaranızı teyit etmek için lütfen bizimle iletişime geçin.",
+    "status": "draft"
+  },
+  {
+    "language": "tr",
+    "text": "Sayın Müşterimiz, SHP-700703 numaralı gönderiniz için adresinizdeki bina numarası sistemimizde doğrulanamamıştır. Teslimatın sorunsuz gerçekleştirilebilmesi için lütfen bina numaranızı bizimle paylaşın.",
+    "shipment_id": "SHP-700703",
+    "channel": "email",
+    "status": "draft"
+  },
+  {
+    "shipment_id": "SHP-700740",
+    "language": "en",
+    "text": "Dear Customer, We are writing to inform you that your shipment SHP-700740 has been reported as damaged during transit (outer box crushed). We have opened a damage claim for your parcel and will contact you shortly with next steps regarding a replacement or refund. We apologize for the inconvenience.",
+    "channel": "email",
+    "status": "draft"
+  },
+  {
+    "text": "Sayın Müşterimiz, SHP-700814 numaralı kargonuzun teslimatında evde bulunamadığınız için ulaşılamamıştır. Teslimat tercihinizi güncellemek veya bilgi almak için lütfen bizimle iletişime geçin.",
+    "channel": "sms",
+    "language": "tr",
+    "shipment_id": "SHP-700814",
+    "status": "draft"
+  },
+  {
+    "shipment_id": "SHP-700888",
+    "language": "tr",
+    "text": "Sayın Müşterimiz, SHP-700888 numaralı gönderinizde hasar tespit edilmiş olup hasar talebi (hasar süreci) başlatılmıştır. Bilgilerinize sunarız.",
+    "channel": "sms",
+    "status": "draft"
+  }
+]

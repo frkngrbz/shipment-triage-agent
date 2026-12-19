@@ -1,0 +1,86 @@
+[
+  {
+    "text": "Hello, this is regarding your express shipment SHP-700148. We have attempted delivery twice without success because the recipient was absent. Please contact us to confirm your availability or delivery preferences before our next attempt.",
+    "shipment_id": "SHP-700148",
+    "language": "en",
+    "channel": "phone_script",
+    "status": "draft"
+  },
+  {
+    "shipment_id": "SHP-700185",
+    "text": "Hello, we had trouble locating the building number for your express shipment SHP-700185 in Besiktas. Could you please provide your correct building number so we can complete your delivery?",
+    "channel": "email",
+    "language": "en",
+    "status": "draft"
+  },
+  {
+    "language": "tr",
+    "channel": "sms",
+    "shipment_id": "SHP-700370",
+    "text": "Sayın müşterimiz, SHP-700370 numaralı kargo gönderiniz için yaptığımız iki teslimat denemesinde adresinizde bulunamadınız. Teslimatı yeniden planlamak için lütfen bizimle iletişime geçin.",
+    "status": "draft"
+  },
+  {
+    "channel": "sms",
+    "shipment_id": "SHP-700518",
+    "language": "tr",
+    "text": "Sayın Müşterimiz, SHP-700518 numaralı kargonuzun teslimatı için adresinizde bulunamadığınızdan dolayı gerçekleştirilememiştir. Lütfen tercih ettiğiniz teslimat zamanını bize bildirin.",
+    "status": "draft"
+  },
+  {
+    "channel": "phone_script",
+    "shipment_id": "SHP-700555",
+    "language": "tr",
+    "text": "Merhaba, SHP-700555 numaralı gönderiniz için adres bilgilerinizde eksiklik tespit edilmiştir. Teslimatın sorunsuz gerçekleştirilebilmesi için açık adres detaylarını teyit etmek amacıyla sizi arıyoruz.",
+    "status": "draft"
+  },
+  {
+    "shipment_id": "SHP-700592",
+    "language": "en",
+    "channel": "phone_script",
+    "text": "Hello, this is regarding your delivery SHP-700592. We have attempted delivery twice without success because the recipient was absent. Please contact us to confirm your availability or delivery preferences before our next attempt.",
+    "status": "draft"
+  },
+  {
+    "shipment_id": "SHP-700666",
+    "text": "Sayın Müşterimiz, SHP-700666 numaralı gönderinizin adresinde eksiklik (bina numarası bulunamadı) tespit edilmiştir. Doğru bina numarasını bizimle paylaşarak teslimatınızı yenilememize yardımcı olabilirsiniz.",
+    "language": "tr",
+    "channel": "email",
+    "status": "draft"
+  },
+  {
+    "text": "Sayın Müşterimiz, SHP-700703 numaralı gönderinizin teslimat adresinde bina numarası bulunamadığından dolayı teslimat gerçekleştirilememiştir. Lütfen bina numaranızı bizimle paylaşarak teslimatın yeniden planlanmasını sağlayınız.",
+    "channel": "email",
+    "language": "tr",
+    "shipment_id": "SHP-700703",
+    "status": "draft"
+  },
+  {
+    "channel": "email",
+    "text": "Dear Customer, We are writing to inform you that your shipment SHP-700740 has unfortunately sustained damage in transit (outer box crushed). We have opened a damage claim and will be in touch shortly regarding next steps and replacement options.",
+    "shipment_id": "SHP-700740",
+    "language": "en",
+    "status": "draft"
+  },
+  {
+    "text": "Sayın Müşterimiz, SHP-700814 numaralı gönderiniz için yapılan teslimat denemelerinde adresinizde ulaşılamamıştır. Teslimat tercihinizi güncellemek için lütfen bizimle iletişime geçin.",
+    "language": "tr",
+    "shipment_id": "SHP-700814",
+    "channel": "sms",
+    "status": "draft"
+  },
+  {
+    "text": "Dear Customer, we noticed your shipment SHP-700851 was reported as damaged during transit (outer box crushed). We have opened a damage claim for you and will follow up with next steps shortly.",
+    "shipment_id": "SHP-700851",
+    "channel": "email",
+    "language": "en",
+    "status": "draft"
+  },
+  {
+    "shipment_id": "SHP-700888",
+    "language": "tr",
+    "channel": "sms",
+    "text": "Sayin musterimiz, SHP-700888 numarali gonderinizde hasar tespit edilmistir. Hasar talebi baslatilmis olup en kisa surede sizinle iletisime gecilecektir.",
+    "status": "draft"
+  }
+]

@@ -1,0 +1,170 @@
+[
+  {
+    "priority": "p3",
+    "shipment_id": "SHP-700037",
+    "reason": "Shipment is marked as damaged (exception_code: DAMAGED), so a damage claim must be opened per policy.",
+    "action": "open_damage_claim",
+    "created_at": "2026-12-18T12:21:16.068Z"
+  },
+  {
+    "action": "return_to_sender",
+    "reason": "Parcels with refused status must be returned to sender.",
+    "priority": "p3",
+    "shipment_id": "SHP-700074",
+    "created_at": "2026-12-18T12:21:36.374Z"
+  },
+  {
+    "shipment_id": "SHP-700111",
+    "reason": "Shipment has a DAMAGED exception code, requiring a damage claim ticket.",
+    "priority": "p3",
+    "action": "open_damage_claim",
+    "created_at": "2026-12-18T12:21:53.023Z"
+  },
+  {
+    "shipment_id": "SHP-700148",
+    "priority": "p2",
+    "action": "contact_customer",
+    "reason": "Two failed delivery attempts due to recipient absent on express shipment; customer must be contacted before a third attempt.",
+    "created_at": "2026-12-18T12:22:15.989Z"
+  },
+  {
+    "action": "contact_customer",
+    "reason": "Address problem (building number not found on street) on an express shipment.",
+    "shipment_id": "SHP-700185",
+    "priority": "p2",
+    "created_at": "2026-12-18T12:22:32.554Z"
+  },
+  {
+    "reason": "Parcel was refused by the recipient.",
+    "priority": "p2",
+    "action": "return_to_sender",
+    "shipment_id": "SHP-700222",
+    "created_at": "2026-12-18T12:22:51.923Z"
+  },
+  {
+    "action": "open_damage_claim",
+    "shipment_id": "SHP-700259",
+    "priority": "p2",
+    "reason": "Shipment reported damaged (outer_box_crushed) with express service level",
+    "created_at": "2026-12-18T12:23:09.267Z"
+  },
+  {
+    "action": "return_to_sender",
+    "priority": "p3",
+    "reason": "Parcels with refused status must be returned to sender.",
+    "shipment_id": "SHP-700296",
+    "created_at": "2026-12-18T12:23:28.372Z"
+  },
+  {
+    "shipment_id": "SHP-700333",
+    "reason": "Parcel has no movement for over 48 hours (stuck at hub since December 16).",
+    "action": "escalate_to_hub",
+    "priority": "p3",
+    "created_at": "2026-12-18T12:23:46.093Z"
+  },
+  {
+    "action": "contact_customer",
+    "priority": "p3",
+    "reason": "Two failed delivery attempts recorded due to recipient absent; customer must be contacted before a third attempt per rules.",
+    "shipment_id": "SHP-700370",
+    "created_at": "2026-12-18T12:24:00.746Z"
+  },
+  {
+    "reason": "Recipient refused the parcel at delivery attempt.",
+    "shipment_id": "SHP-700407",
+    "priority": "p3",
+    "action": "return_to_sender",
+    "created_at": "2026-12-18T12:24:20.519Z"
+  },
+  {
+    "shipment_id": "SHP-700444",
+    "reason": "Single failed delivery attempt due to recipient absent; rescheduling delivery as per standard procedure.",
+    "action": "reschedule_delivery",
+    "priority": "p3",
+    "created_at": "2026-12-18T12:24:35.146Z"
+  },
+  {
+    "shipment_id": "SHP-700481",
+    "priority": "p3",
+    "action": "escalate_to_hub",
+    "reason": "Shipment has no movement for over 48h (stuck at HUB-ANATOLIA-2 since Dec 17).",
+    "created_at": "2026-12-18T12:24:50.735Z"
+  },
+  {
+    "reason": "First delivery attempt failed due to recipient absent; rescheduling standard service.",
+    "priority": "p3",
+    "shipment_id": "SHP-700518",
+    "action": "reschedule_delivery",
+    "created_at": "2026-12-18T12:25:07.747Z"
+  },
+  {
+    "reason": "Address problem encountered during delivery attempt, customer prefers phone contact.",
+    "action": "contact_customer",
+    "shipment_id": "SHP-700555",
+    "priority": "p3",
+    "created_at": "2026-12-18T12:25:25.109Z"
+  },
+  {
+    "action": "contact_customer",
+    "shipment_id": "SHP-700592",
+    "priority": "p3",
+    "reason": "Two failed delivery attempts due to recipient absent; must contact customer before a third attempt.",
+    "created_at": "2026-12-18T12:25:50.298Z"
+  },
+  {
+    "priority": "p3",
+    "action": "escalate_to_hub",
+    "shipment_id": "SHP-700629",
+    "reason": "Parcel has no movement for over 48 hours (stuck at HUB-EUROPE-1 since Dec 19).",
+    "created_at": "2026-12-18T12:26:08.883Z"
+  },
+  {
+    "shipment_id": "SHP-700666",
+    "action": "contact_customer",
+    "priority": "p3",
+    "reason": "Address problem (building number not found on street) requires customer contact per rules.",
+    "created_at": "2026-12-18T12:26:23.688Z"
+  },
+  {
+    "shipment_id": "SHP-700703",
+    "action": "contact_customer",
+    "priority": "p3",
+    "reason": "Address problem: building number not found on street, customer must be contacted to confirm address details.",
+    "created_at": "2026-12-18T12:26:40.888Z"
+  },
+  {
+    "reason": "Shipment reported damaged at HUB-ANATOLIA-2 with outer box crushed (exception code DAMAGED).",
+    "priority": "p3",
+    "shipment_id": "SHP-700740",
+    "action": "open_damage_claim",
+    "created_at": "2026-12-18T12:26:57.257Z"
+  },
+  {
+    "priority": "p3",
+    "shipment_id": "SHP-700777",
+    "action": "escalate_to_hub",
+    "reason": "Parcel has been stuck at HUB-EUROPE-1 with no movement for over 48 hours.",
+    "created_at": "2026-12-18T12:27:18.774Z"
+  },
+  {
+    "priority": "p3",
+    "shipment_id": "SHP-700814",
+    "action": "contact_customer",
+    "reason": "Shipment has failed delivery attempts (recipient absent), requiring customer contact before further attempts.",
+    "created_at": "2026-12-18T12:27:39.364Z"
+  },
+  {
+    "priority": "p3",
+    "action": "open_damage_claim",
+    "shipment_id": "SHP-700851",
+    "reason": "Shipment reported with damaged outer box (exception code DAMAGED) at HUB-ANATOLIA-2.",
+    "created_at": "2026-12-18T12:27:56.228Z"
+  },
+  {
+    "priority": "p3",
+    "reason": "Shipment reported damaged at HUB-EUROPE-1 with outer box crushed.",
+    "action": "open_damage_claim",
+    "shipment_id": "SHP-700888",
+    "created_at": "2026-12-18T12:28:14.329Z"
+  }
+]

@@ -1,0 +1,391 @@
+{
+  "release": "triage@2.0.0-full",
+  "day": "2026-12-21",
+  "runs": 24,
+  "errors": 1,
+  "input_tokens": 141591,
+  "output_tokens": 5574,
+  "total_ms": 489679,
+  "results": [
+    {
+      "shipment_id": "SHP-700037",
+      "steps": 4,
+      "tool_calls": {
+        "get_shipment": 1,
+        "get_customer": 1,
+        "create_ticket": 1
+      },
+      "input_tokens": 3493,
+      "output_tokens": 144,
+      "ms": 13383,
+      "final": "I have decided to open a damage claim for shipment SHP-700037 because the parcel was logged with the DAMAGED exception code.",
+      "retries": 0
+    },
+    {
+      "shipment_id": "SHP-700074",
+      "steps": 4,
+      "tool_calls": {
+        "get_shipment": 1,
+        "get_customer": 1,
+        "create_ticket": 1
+      },
+      "input_tokens": 3485,
+      "output_tokens": 128,
+      "ms": 16678,
+      "final": "I decided to return the shipment to the sender (p3 priority) because the recipient refused the parcel.",
+      "retries": 0
+    },
+    {
+      "shipment_id": "SHP-700111",
+      "steps": 3,
+      "tool_calls": {
+        "get_shipment": 1,
+        "create_ticket": 1
+      },
+      "input_tokens": 2505,
+      "output_tokens": 124,
+      "ms": 12398,
+      "final": "I have opened a damage claim for shipment SHP-700111 because the parcel is recorded as damaged in the system.",
+      "retries": 0
+    },
+    {
+      "shipment_id": "SHP-700148",
+      "steps": 4,
+      "tool_calls": {
+        "get_shipment": 1,
+        "get_tracking": 1,
+        "get_customer": 1,
+        "create_ticket": 1,
+        "draft_customer_message": 1
+      },
+      "input_tokens": 7850,
+      "output_tokens": 293,
+      "ms": 17281,
+      "final": "I have decided to contact the customer regarding shipment SHP-700148 because it has accumulated two failed delivery attempts due to recipient absence, and our policy requires contacting the customer prior to a third delivery attempt for express shipments.",
+      "retries": 0
+    },
+    {
+      "shipment_id": "SHP-700185",
+      "steps": 4,
+      "tool_calls": {
+        "get_shipment": 1,
+        "get_tracking": 1,
+        "check_address": 1,
+        "get_customer": 1,
+        "create_ticket": 1,
+        "draft_customer_message": 1
+      },
+      "input_tokens": 6647,
+      "output_tokens": 306,
+      "ms": 16917,
+      "final": "I have decided to contact the customer regarding shipment SHP-700185 because the address has a problem (building number not found) and the express service requires a priority 2 customer verification before delivery can proceed.",
+      "retries": 0
+    },
+    {
+      "shipment_id": "SHP-700222",
+      "steps": 4,
+      "tool_calls": {
+        "get_shipment": 1,
+        "get_tracking": 1,
+        "check_address": 1,
+        "get_customer": 1,
+        "create_ticket": 1
+      },
+      "input_tokens": 6452,
+      "output_tokens": 201,
+      "ms": 16678,
+      "final": "I have decided to return the shipment to the sender because the parcel was refused by the recipient.",
+      "retries": 0
+    },
+    {
+      "shipment_id": "SHP-700259",
+      "steps": 3,
+      "tool_calls": {
+        "get_shipment": 1,
+        "get_tracking": 1,
+        "check_address": 1,
+        "get_customer": 1
+      },
+      "input_tokens": 2316,
+      "output_tokens": 105,
+      "ms": 12973,
+      "final": "",
+      "retries": 0,
+      "error": "{\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+    },
+    {
+      "shipment_id": "SHP-700296",
+      "steps": 5,
+      "tool_calls": {
+        "get_shipment": 1,
+        "get_tracking": 1,
+        "get_customer": 1,
+        "create_ticket": 1
+      },
+      "input_tokens": 7167,
+      "output_tokens": 160,
+      "ms": 20304,
+      "final": "I decided to return shipment SHP-700296 to the sender because the recipient refused the delivery.",
+      "retries": 0
+    },
+    {
+      "shipment_id": "SHP-700333",
+      "steps": 3,
+      "tool_calls": {
+        "get_shipment": 1,
+        "get_tracking": 1,
+        "check_address": 1,
+        "create_ticket": 1
+      },
+      "input_tokens": 3553,
+      "output_tokens": 195,
+      "ms": 12998,
+      "final": "I have escalated shipment SHP-700333 to the hub because tracking shows no movement for more than 48 hours since arriving at HUB-EUROPE-1.",
+      "retries": 0
+    },
+    {
+      "shipment_id": "SHP-700370",
+      "steps": 4,
+      "tool_calls": {
+        "get_shipment": 1,
+        "get_tracking": 1,
+        "check_address": 1,
+        "get_customer": 1,
+        "create_ticket": 1,
+        "draft_customer_message": 1
+      },
+      "input_tokens": 7965,
+      "output_tokens": 300,
+      "ms": 17174,
+      "final": "I decided to contact the customer because there have been two failed delivery attempts due to the recipient being absent, and operational rules require customer contact before any third delivery attempt.",
+      "retries": 0
+    },
+    {
+      "shipment_id": "SHP-700407",
+      "steps": 3,
+      "tool_calls": {
+        "get_shipment": 1,
+        "get_tracking": 1,
+        "check_address": 1,
+        "create_ticket": 1
+      },
+      "input_tokens": 4443,
+      "output_tokens": 159,
+      "ms": 11906,
+      "final": "I decided to return the shipment to the sender because the parcel was refused by the recipient during delivery.",
+      "retries": 0
+    },
+    {
+      "shipment_id": "SHP-700444",
+      "steps": 4,
+      "tool_calls": {
+        "get_shipment": 1,
+        "get_tracking": 1,
+        "check_address": 1,
+        "get_customer": 1,
+        "create_ticket": 1
+      },
+      "input_tokens": 6467,
+      "output_tokens": 197,
+      "ms": 16771,
+      "final": "I decided to reschedule delivery for shipment SHP-700444 because it was only the first failed attempt due to the recipient being absent.",
+      "retries": 0
+    },
+    {
+      "shipment_id": "SHP-700481",
+      "steps": 5,
+      "tool_calls": {
+        "get_shipment": 1,
+        "get_tracking": 1,
+        "get_customer": 1,
+        "create_ticket": 1
+      },
+      "input_tokens": 5832,
+      "output_tokens": 197,
+      "ms": 61472,
+      "final": "I have escalated shipment SHP-700481 to the hub because it has experienced no movement for over 48 hours since arriving at HUB-ANATOLIA-2 on December 17.",
+      "retries": 1
+    },
+    {
+      "shipment_id": "SHP-700518",
+      "steps": 4,
+      "tool_calls": {
+        "get_shipment": 1,
+        "get_tracking": 1,
+        "check_address": 1,
+        "get_customer": 1,
+        "create_ticket": 1,
+        "draft_customer_message": 1
+      },
+      "input_tokens": 6604,
+      "output_tokens": 305,
+      "ms": 16463,
+      "final": "I decided to contact the customer and draft an SMS in Turkish because the first delivery attempt failed due to the recipient being absent and our policy requires contacting the customer on delivery exceptions.",
+      "retries": 0
+    },
+    {
+      "shipment_id": "SHP-700555",
+      "steps": 4,
+      "tool_calls": {
+        "get_shipment": 1,
+        "get_tracking": 1,
+        "get_customer": 1,
+        "draft_customer_message": 1,
+        "create_ticket": 1
+      },
+      "input_tokens": 6462,
+      "output_tokens": 274,
+      "ms": 16862,
+      "final": "I decided to contact the customer because the shipment encountered an address problem (`address_not_found`) during delivery, and we need to clarify their location details.",
+      "retries": 0
+    },
+    {
+      "shipment_id": "SHP-700592",
+      "steps": 6,
+      "tool_calls": {
+        "get_shipment": 1,
+        "get_tracking": 1,
+        "get_customer": 1,
+        "draft_customer_message": 1,
+        "create_ticket": 1
+      },
+      "input_tokens": 11164,
+      "output_tokens": 269,
+      "ms": 25362,
+      "final": "I have decided to contact the customer because there have been two failed delivery attempts due to the recipient being absent, and our policy requires customer contact prior to any third attempt.",
+      "retries": 0
+    },
+    {
+      "shipment_id": "SHP-700629",
+      "steps": 4,
+      "tool_calls": {
+        "get_shipment": 1,
+        "get_tracking": 1,
+        "check_address": 1,
+        "get_customer": 1,
+        "create_ticket": 1
+      },
+      "input_tokens": 5112,
+      "output_tokens": 214,
+      "ms": 16644,
+      "final": "I have escalated shipment SHP-700629 to the hub because it has experienced no tracking movement for over 48 hours since arriving at the facility.",
+      "retries": 0
+    },
+    {
+      "shipment_id": "SHP-700666",
+      "steps": 4,
+      "tool_calls": {
+        "get_shipment": 1,
+        "get_tracking": 1,
+        "check_address": 1,
+        "get_customer": 1,
+        "draft_customer_message": 1,
+        "create_ticket": 1
+      },
+      "input_tokens": 6661,
+      "output_tokens": 310,
+      "ms": 16886,
+      "final": "I decided to contact the customer because the shipment has an address problem (building number not found on street), and I drafted a message in Turkish via email to request the correct address details.",
+      "retries": 0
+    },
+    {
+      "shipment_id": "SHP-700703",
+      "steps": 4,
+      "tool_calls": {
+        "get_shipment": 1,
+        "get_customer": 1,
+        "check_address": 1,
+        "get_tracking": 1,
+        "draft_customer_message": 1,
+        "create_ticket": 1
+      },
+      "input_tokens": 5654,
+      "output_tokens": 312,
+      "ms": 16908,
+      "final": "I decided to contact the customer because the address validation failed due to a missing building number on the street after a delivery attempt, and drafted an email in Turkish asking them to provide the correct details.",
+      "retries": 0
+    },
+    {
+      "shipment_id": "SHP-700740",
+      "steps": 6,
+      "tool_calls": {
+        "get_shipment": 1,
+        "get_tracking": 1,
+        "get_customer": 1,
+        "create_ticket": 1,
+        "draft_customer_message": 1
+      },
+      "input_tokens": 8358,
+      "output_tokens": 295,
+      "ms": 25040,
+      "final": "I decided to open a damage claim for shipment SHP-700740 because the tracking and shipment records show a reported damage exception (\"outer_box_crushed\" and DAMAGED exception code), and damaged goods require a damage claim and customer notification.",
+      "retries": 0
+    },
+    {
+      "shipment_id": "SHP-700777",
+      "steps": 4,
+      "tool_calls": {
+        "get_shipment": 1,
+        "get_tracking": 1,
+        "check_address": 1,
+        "get_customer": 1,
+        "create_ticket": 1
+      },
+      "input_tokens": 5104,
+      "output_tokens": 208,
+      "ms": 58252,
+      "final": "I have decided to escalate shipment SHP-700777 to the hub because tracking shows it has had no movement for more than 48 hours.",
+      "retries": 1
+    },
+    {
+      "shipment_id": "SHP-700814",
+      "steps": 4,
+      "tool_calls": {
+        "get_shipment": 1,
+        "get_tracking": 1,
+        "check_address": 1,
+        "get_customer": 1,
+        "create_ticket": 1,
+        "draft_customer_message": 1
+      },
+      "input_tokens": 6598,
+      "output_tokens": 306,
+      "ms": 16580,
+      "final": "I have decided to contact the customer because there have been two failed delivery attempts, and our policy requires customer outreach before any third attempt.",
+      "retries": 0
+    },
+    {
+      "shipment_id": "SHP-700851",
+      "steps": 4,
+      "tool_calls": {
+        "get_shipment": 1,
+        "get_tracking": 1,
+        "check_address": 1,
+        "get_customer": 1,
+        "create_ticket": 1,
+        "draft_customer_message": 1
+      },
+      "input_tokens": 5910,
+      "output_tokens": 304,
+      "ms": 16826,
+      "final": "I have decided to open a damage claim for shipment SHP-700851 because the parcel was reported as damaged with a crushed outer box at the hub, and I have also drafted a notification email for the customer.",
+      "retries": 0
+    },
+    {
+      "shipment_id": "SHP-700888",
+      "steps": 4,
+      "tool_calls": {
+        "get_shipment": 1,
+        "get_tracking": 1,
+        "get_customer": 1,
+        "create_ticket": 1,
+        "draft_customer_message": 1
+      },
+      "input_tokens": 5789,
+      "output_tokens": 268,
+      "ms": 16923,
+      "final": "I decided to open a damage claim for shipment SHP-700888 because the parcel was reported as damaged with a crushed outer box during transit.",
+      "retries": 0
+    }
+  ]
+}

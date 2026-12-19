@@ -4,3 +4,4 @@ outbox/*
 .env
 runs/
 /demo/
+.demo-env
