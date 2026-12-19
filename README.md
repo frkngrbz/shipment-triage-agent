@@ -71,6 +71,18 @@ Each run writes a summary to `runs/<release>-<timestamp>.json` and the tickets a
 - `npm run desk` renders `outbox/` and the newest run summary as one static page in `demo/index.html`.
 - `npm test` runs the unit tests.
 
+## Recording the demo
+
+The video is recorded with [vhs](https://github.com/charmbracelet/vhs) from the repo root, with `GEMINI_API_KEY`, `SENTRY_DSN` and a Sentry CLI login in the environment:
+
+```sh
+vhs scripts/demo/01-run.tape     # the queue, a live run of two shipments, the outbox
+vhs scripts/demo/02-sentry.tape  # runs, failures, broken tool calls and conversations, read back with the Sentry CLI
+vhs scripts/demo/03-quota.tape   # the day the daily quota ran out
+```
+
+`scripts/demo/conversation.sh` prints a Sentry conversation compactly, and `scripts/demo/quota-event.sh` prints the quota, limit, retry hint and in-app frame of a Gemini 429 event.
+
 ## Limits
 
 The data is synthetic and the rules are simple on purpose. Sentry's cost figures are its estimates from list prices; the runs themselves used the Gemini free tier.
