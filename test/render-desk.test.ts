@@ -16,7 +16,10 @@ test('renders sorted tickets, escaped drafts and the newest run summary', (t) =>
   const tickets = [
     { shipment_id: 'SHP-3', action: 'hold', priority: 'p3', reason: 'Later' },
     { shipment_id: 'SHP-1<&', action: 'contact<&', priority: 'p1', reason: '<script>alert("x")</script>' },
-    { shipment_id: 'SHP-2', action: 'hold', priority: 'p2', reason: "Customer's request" },
+    { shipment_id: 'SHP-2', action: 'hold', priority: 'p2', reason: "Customer's request", based_on: [
+      { tool: 'get_tracking', arguments: { shipment_id: 'SHP-2' }, output: { events: [{ status: 'attempt_failed', reason: '<absent>' }] } },
+      { tool: 'get_customer', arguments: { customer_ref: 'CUST-1' }, error: 'no customer CUST-1', error_type: 'not_found' },
+    ] },
   ];
   write('outbox/tickets.json', tickets);
   write('outbox/messages.json', [
@@ -48,6 +51,11 @@ test('renders sorted tickets, escaped drafts and the newest run summary', (t) =>
   assert.equal(html.includes('<script>'), false);
   assert.match(html, /Release v&lt;&amp; · 3 runs · 1 failed runs · 123 input tokens · 45 output tokens · 678 ms total/);
   assert.doesNotMatch(html, /Release old/);
+  assert.equal((html.match(/<details>/g) ?? []).length, 1);
+  assert.match(html, /Based on 2 lookups/);
+  assert.match(html, /get_tracking \{&quot;shipment_id&quot;:&quot;SHP-2&quot;\}/);
+  assert.match(html, /events:\n  \{&quot;status&quot;:&quot;attempt_failed&quot;,&quot;reason&quot;:&quot;&lt;absent&gt;&quot;\}/);
+  assert.match(html, /not_found: no customer CUST-1/);
 });
 
 test('renders without a run summary or drafts', (t) => {

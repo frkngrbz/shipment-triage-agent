@@ -45,13 +45,40 @@ export class ToolError extends Error {
   constructor(type: string, msg: string) { super(msg); this.type = type; }
 }
 
+// v3.1: a ticket keeps the lookups it was based on. The person reviewing a draft
+// at 08:00 is really reviewing these results, so they travel with the decision
+// instead of living only on the tool spans in Sentry.
+export const LOOKUP_TOOLS = ['get_shipment', 'get_tracking', 'get_customer', 'check_address'];
+export type Lookup = { tool: string; arguments: unknown; output?: unknown; error?: string; error_type?: string };
+export type ToolContext = { lookups: Lookup[] };
+export type ToolResult = { output: unknown } | { error: string; type: string };
+
+// Runs one tool call for an agent run. Lookups, failed ones included, are
+// recorded in ctx.lookups exactly as the model saw them.
+export function runTool(name: string, args: any, ctx: ToolContext): ToolResult {
+  const record = (entry: Omit<Lookup, 'tool' | 'arguments'>) => {
+    if (LOOKUP_TOOLS.includes(name)) ctx.lookups.push(structuredClone({ tool: name, arguments: args, ...entry }));
+  };
+  try {
+    const handler = handlers[name];
+    if (!handler) throw new ToolError('unknown_tool', `no tool named ${name}`);
+    const output = handler(args, ctx);
+    record({ output });
+    return { output };
+  } catch (e: any) {
+    const type: string = e?.type ?? 'tool_error';
+    record({ error: e.message, error_type: type });
+    return { error: e.message, type };
+  }
+}
+
 const findShipment = (id: string) => {
   const s = shipments.find((x) => x.shipment_id === id);
   if (!s) throw new ToolError('not_found', `no shipment ${id}`);
   return s;
 };
 
-export const handlers: Record<string, (a: any) => unknown> = {
+export const handlers: Record<string, (a: any, ctx?: ToolContext) => unknown> = {
   get_shipment: ({ shipment_id }) => findShipment(shipment_id),
   // v2: the carrier payload carries device, GPS and raw-scan metadata on every
   // event. The decision needs status, reason, time and place only.
@@ -72,10 +99,10 @@ export const handlers: Record<string, (a: any) => unknown> = {
       ? { valid: true }
       : { valid: false, problem: 'building number not found on street', suggestion: 'confirm building number with customer' };
   },
-  create_ticket: (a) => {
+  create_ticket: (a, ctx) => {
     findShipment(a.shipment_id);
     if (!ACTIONS.includes(a.action)) throw new ToolError('invalid_argument', `unknown action ${a.action}`);
-    outbox.tickets.push({ ...a, created_at: new Date().toISOString() });
+    outbox.tickets.push({ ...a, created_at: new Date().toISOString(), based_on: structuredClone(ctx?.lookups ?? []) });
     return { ok: true, ticket_no: outbox.tickets.length };
   },
   draft_customer_message: (a) => {

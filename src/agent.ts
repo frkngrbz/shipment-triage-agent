@@ -2,7 +2,7 @@
 // Sentry's Google Gen AI integration; the agent and tool spans are added here.
 import * as Sentry from '@sentry/node';
 import { GoogleGenAI, type Content } from '@google/genai';
-import { declarations, handlers, ToolError } from './tools.ts';
+import { declarations, runTool, type ToolContext } from './tools.ts';
 
 export const AGENT = 'exception-desk';
 const MODEL = process.env.TRIAGE_MODEL ?? 'gemini-3.5-flash-lite';
@@ -67,6 +67,7 @@ export async function triage(shipment_id: string): Promise<RunStats> {
     attributes: { 'gen_ai.operation.name': 'invoke_agent', 'gen_ai.agent.name': AGENT, 'gen_ai.request.model': MODEL, 'shipment.id': shipment_id },
   }, async (agentSpan) => {
     const contents: Content[] = [{ role: 'user', parts: [{ text: `Triage shipment ${shipment_id}.` }] }];
+    const ctx: ToolContext = { lookups: [] };
     try {
       while (stats.steps < MAX_STEPS) {
         stats.steps++;
@@ -88,17 +89,14 @@ export async function triage(shipment_id: string): Promise<RunStats> {
             attributes: { 'gen_ai.operation.name': 'execute_tool', 'gen_ai.tool.name': name, 'gen_ai.agent.name': AGENT,
               'gen_ai.tool.call.arguments': JSON.stringify(call.args ?? {}) },
           }, (span) => {
-            try {
-              const handler = handlers[name];
-              if (!handler) throw new ToolError('unknown_tool', `no tool named ${name}`);
-              const out = handler(call.args ?? {});
-              span.setAttribute('gen_ai.tool.call.result', JSON.stringify(out));
-              return { output: out };
-            } catch (e: any) {
-              span.setStatus({ code: 2, message: e.message });
-              span.setAttribute('error.type', e.type ?? 'tool_error');
-              return { error: e.message };
+            const result = runTool(name, call.args ?? {}, ctx);
+            if ('output' in result) {
+              span.setAttribute('gen_ai.tool.call.result', JSON.stringify(result.output));
+              return { output: result.output };
             }
+            span.setStatus({ code: 2, message: result.error });
+            span.setAttribute('error.type', result.type);
+            return { error: result.error };
           });
           parts.push({ functionResponse: { id: call.id, name, response } });
         }

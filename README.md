@@ -24,6 +24,14 @@ What changed between releases, and which trace pointed at it:
 - **2.0.0** paces model calls 4.2 s apart and waits out a 429 (1.0.0: 16 runs failed on the free tier's 15 requests per minute), returns compact tracking events (the full carrier payload costs 26% more input tokens per run, see `2.0.0-full`), and says in `get_customer`'s schema that it takes the `customer_ref` from `get_shipment` (1.0.0: one invented customer id and one shipment id passed as a customer ref).
 - **3.0.0** stops the queue on the daily quota instead of retrying (2.0.0 read "retry in 19h19m59s" as no hint and retried every 30 s), retries a 503 with backoff (2.0.0-full lost a ticket to one 503), and adds the missing rule for a single failed attempt (2.0.0 sent one of three such shipments to `contact_customer`, 2.0.0-full two).
 
+### 3.1.0: the lookups travel with the ticket
+
+Added on 23 December 2026, after the challenge post, from a reader's comment: whoever reviews a draft at 08:00 is really reviewing the lookups behind it, and until 3.0.0 those results lived only on the tool spans in Sentry. From 3.1.0 every ticket in `outbox/tickets.json` has `based_on`: the `get_shipment`, `get_tracking`, `get_customer` and `check_address` calls of that run, with their arguments and results exactly as the model saw them, and failed ones with their error. `npm run desk` shows them under each ticket.
+
+SHP-700814 is the case it is for. In 2.0.0 its ticket said "failed delivery attempts" and chose `contact_customer`; the tracking result had one `attempt_failed` event. With `based_on`, the reviewer sees that event under the ticket.
+
+3.1.0 was checked on three shipments (SHP-700814, SHP-700666, SHP-700296): 0 failed runs, 3 tickets, all 3 right, 13,245 input tokens. Its outbox and run summary are in [`docs/evidence/`](docs/evidence/). It has not been run on the whole queue, so the table above stops at 3.0.0.
+
 ## How it is traced
 
 - `src/instrument.ts` starts Sentry before anything else (`node --import ./src/instrument.ts`), so `@sentry/node` instruments the Google Gen AI SDK. Every model call becomes a `gen_ai` span with the model, the token counts and, because the data is synthetic, the prompts and responses.
@@ -50,11 +58,11 @@ Requires Node 24 and a Gemini API key (the free tier is enough, which is the poi
 npm install
 export GEMINI_API_KEY=...      # never commit it
 export SENTRY_DSN=...          # your project's DSN
-TRIAGE_RELEASE=triage@3.0.0 npm run triage            # the whole queue
-TRIAGE_RELEASE=triage@3.0.0 npm run triage -- SHP-700148 SHP-700666   # selected shipments
+TRIAGE_RELEASE=triage@3.1.0 npm run triage            # the whole queue
+TRIAGE_RELEASE=triage@3.1.0 npm run triage -- SHP-700148 SHP-700666   # selected shipments
 ```
 
-Each run writes a summary to `runs/<release>-<timestamp>.json` and the tickets and drafts to `outbox/`.
+Each run writes a summary to `runs/<release>-<timestamp>.json` and the tickets and drafts to `outbox/`. From 3.1.0 each ticket also carries `based_on`, the lookups the decision was made from.
 
 | Variable | Default | Purpose |
 | --- | --- | --- |
@@ -68,7 +76,7 @@ Each run writes a summary to `runs/<release>-<timestamp>.json` and the tickets a
 
 - `npm run compare` reads every summary in `runs/` (or the folder you pass: `npm run compare -- path/to/runs`) and prints one table across releases: failed runs, retries, tokens, tokens per successful run, median run time, tool calls.
 - `npm run check -- --tickets outbox/tickets.json` compares every ticket the agent recorded with the desk rules and lists the shipments where the agent chose a different action.
-- `npm run desk` renders `outbox/` and the newest run summary as one static page in `demo/index.html`.
+- `npm run desk` renders `outbox/` and the newest run summary as one static page in `demo/index.html`, with the lookups behind each ticket (3.1.0 outboxes).
 - `npm test` runs the unit tests.
 
 ## Recording the demo

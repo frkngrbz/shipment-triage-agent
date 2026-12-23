@@ -1,0 +1,9 @@
+[
+  {
+    "shipment_id": "SHP-700666",
+    "channel": "email",
+    "text": "Sayın Müşterimiz, SHP-700666 numaralı gönderiniz adres yetersizliği veya hatası nedeniyle teslim edilememiştir. Lütfen teslimat adresinizi güncelleyiniz.",
+    "language": "tr",
+    "status": "draft"
+  }
+]

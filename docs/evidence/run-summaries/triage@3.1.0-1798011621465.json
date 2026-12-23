@@ -1,0 +1,59 @@
+{
+  "release": "triage@3.1.0",
+  "day": "2026-12-21",
+  "runs": 3,
+  "errors": 0,
+  "input_tokens": 13245,
+  "output_tokens": 690,
+  "total_ms": 49174,
+  "results": [
+    {
+      "shipment_id": "SHP-700814",
+      "steps": 4,
+      "tool_calls": {
+        "get_shipment": 1,
+        "get_tracking": 1,
+        "check_address": 1,
+        "get_customer": 1,
+        "create_ticket": 1
+      },
+      "input_tokens": 4429,
+      "output_tokens": 199,
+      "ms": 15213,
+      "final": "I have decided to reschedule delivery for shipment SHP-700814 since there has only been one failed attempt due to the recipient being absent.",
+      "retries": 0
+    },
+    {
+      "shipment_id": "SHP-700666",
+      "steps": 4,
+      "tool_calls": {
+        "get_shipment": 1,
+        "get_tracking": 1,
+        "get_customer": 1,
+        "draft_customer_message": 1,
+        "create_ticket": 1
+      },
+      "input_tokens": 4432,
+      "output_tokens": 255,
+      "ms": 18785,
+      "final": "I decided to contact the customer and draft an email in Turkish because the shipment encountered an address problem during delivery.",
+      "retries": 0
+    },
+    {
+      "shipment_id": "SHP-700296",
+      "steps": 4,
+      "tool_calls": {
+        "get_shipment": 1,
+        "get_tracking": 1,
+        "check_address": 1,
+        "get_customer": 1,
+        "create_ticket": 1
+      },
+      "input_tokens": 4384,
+      "output_tokens": 236,
+      "ms": 15176,
+      "final": "I have decided to set the action to return_to_sender with priority p3 because the shipment was explicitly refused by the recipient.",
+      "retries": 0
+    }
+  ]
+}

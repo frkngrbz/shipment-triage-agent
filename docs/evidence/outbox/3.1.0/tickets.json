@@ -1,0 +1,239 @@
+[
+  {
+    "priority": "p3",
+    "shipment_id": "SHP-700814",
+    "action": "reschedule_delivery",
+    "reason": "Single failed delivery attempt due to recipient absent; rescheduling delivery per rules.",
+    "created_at": "2026-12-23T07:39:45.262Z",
+    "based_on": [
+      {
+        "tool": "get_shipment",
+        "arguments": {
+          "shipment_id": "SHP-700814"
+        },
+        "output": {
+          "shipment_id": "SHP-700814",
+          "customer_ref": "C-7256",
+          "district": "Pendik",
+          "service": "standard",
+          "declared_value_try": 6809,
+          "parcels": 1,
+          "created_at": "2026-12-14T09:00:00+03:00",
+          "exception_code": "DELIVERY_ATTEMPT_FAILED",
+          "address_validated": true
+        }
+      },
+      {
+        "tool": "get_tracking",
+        "arguments": {
+          "shipment_id": "SHP-700814"
+        },
+        "output": {
+          "events": [
+            {
+              "status": "picked_up",
+              "reason": null,
+              "at": "2026-12-14T23:00:00.000Z",
+              "facility": "HUB-EUROPE-1"
+            },
+            {
+              "status": "arrived_hub",
+              "reason": null,
+              "at": "2026-12-15T02:00:00.000Z",
+              "facility": "HUB-ANATOLIA-2"
+            },
+            {
+              "status": "out_for_delivery",
+              "reason": null,
+              "at": "2026-12-15T23:00:00.000Z",
+              "facility": "HUB-ANATOLIA-2"
+            },
+            {
+              "status": "attempt_failed",
+              "reason": "recipient_absent",
+              "at": "2026-12-16T09:00:00.000Z",
+              "facility": "HUB-EUROPE-1"
+            }
+          ]
+        }
+      },
+      {
+        "tool": "check_address",
+        "arguments": {
+          "shipment_id": "SHP-700814"
+        },
+        "output": {
+          "valid": true
+        }
+      },
+      {
+        "tool": "get_customer",
+        "arguments": {
+          "customer_ref": "C-7256"
+        },
+        "output": {
+          "customer_ref": "C-7256",
+          "preferred_channel": "sms",
+          "quiet_hours": "22:00-08:00",
+          "language": "tr",
+          "previous_exceptions_90d": 2
+        }
+      }
+    ]
+  },
+  {
+    "shipment_id": "SHP-700666",
+    "action": "contact_customer",
+    "reason": "Address problem reported during delivery attempt; customer needs to be contacted for correct address details.",
+    "priority": "p3",
+    "created_at": "2026-12-23T07:40:01.473Z",
+    "based_on": [
+      {
+        "tool": "get_shipment",
+        "arguments": {
+          "shipment_id": "SHP-700666"
+        },
+        "output": {
+          "shipment_id": "SHP-700666",
+          "customer_ref": "C-7652",
+          "district": "Kartal",
+          "service": "standard",
+          "declared_value_try": 8264,
+          "parcels": 1,
+          "created_at": "2026-12-15T09:00:00+03:00",
+          "exception_code": "ADDRESS_PROBLEM",
+          "address_validated": false
+        }
+      },
+      {
+        "tool": "get_tracking",
+        "arguments": {
+          "shipment_id": "SHP-700666"
+        },
+        "output": {
+          "events": [
+            {
+              "status": "picked_up",
+              "reason": null,
+              "at": "2026-12-15T10:00:00.000Z",
+              "facility": "HUB-ANATOLIA-1"
+            },
+            {
+              "status": "arrived_hub",
+              "reason": null,
+              "at": "2026-12-15T22:00:00.000Z",
+              "facility": "HUB-ANATOLIA-2"
+            },
+            {
+              "status": "out_for_delivery",
+              "reason": null,
+              "at": "2026-12-16T14:00:00.000Z",
+              "facility": "HUB-ANATOLIA-2"
+            },
+            {
+              "status": "attempt_failed",
+              "reason": "address_not_found",
+              "at": "2026-12-17T07:00:00.000Z",
+              "facility": "HUB-ANATOLIA-1"
+            }
+          ]
+        }
+      },
+      {
+        "tool": "get_customer",
+        "arguments": {
+          "customer_ref": "C-7652"
+        },
+        "output": {
+          "customer_ref": "C-7652",
+          "preferred_channel": "email",
+          "quiet_hours": "22:00-08:00",
+          "language": "tr",
+          "previous_exceptions_90d": 3
+        }
+      }
+    ]
+  },
+  {
+    "reason": "Parcel was refused by the recipient during delivery attempt.",
+    "action": "return_to_sender",
+    "priority": "p3",
+    "shipment_id": "SHP-700296",
+    "created_at": "2026-12-23T07:40:17.465Z",
+    "based_on": [
+      {
+        "tool": "get_shipment",
+        "arguments": {
+          "shipment_id": "SHP-700296"
+        },
+        "output": {
+          "shipment_id": "SHP-700296",
+          "customer_ref": "C-7404",
+          "district": "Maltepe",
+          "service": "standard",
+          "declared_value_try": 9062,
+          "parcels": 1,
+          "created_at": "2026-12-17T09:00:00+03:00",
+          "exception_code": "REFUSED",
+          "address_validated": true
+        }
+      },
+      {
+        "tool": "get_tracking",
+        "arguments": {
+          "shipment_id": "SHP-700296"
+        },
+        "output": {
+          "events": [
+            {
+              "status": "picked_up",
+              "reason": null,
+              "at": "2026-12-17T23:00:00.000Z",
+              "facility": "HUB-ANATOLIA-2"
+            },
+            {
+              "status": "arrived_hub",
+              "reason": null,
+              "at": "2026-12-18T06:00:00.000Z",
+              "facility": "HUB-EUROPE-1"
+            },
+            {
+              "status": "out_for_delivery",
+              "reason": null,
+              "at": "2026-12-19T04:00:00.000Z",
+              "facility": "HUB-EUROPE-1"
+            },
+            {
+              "status": "attempt_failed",
+              "reason": "refused_by_recipient",
+              "at": "2026-12-19T15:00:00.000Z",
+              "facility": "HUB-ANATOLIA-1"
+            }
+          ]
+        }
+      },
+      {
+        "tool": "check_address",
+        "arguments": {
+          "shipment_id": "SHP-700296"
+        },
+        "output": {
+          "valid": true
+        }
+      },
+      {
+        "tool": "get_customer",
+        "arguments": {
+          "customer_ref": "C-7404"
+        },
+        "output": {
+          "customer_ref": "C-7404",
+          "preferred_channel": "sms",
+          "quiet_hours": null,
+          "language": "en",
+          "previous_exceptions_90d": 3
+        }
+      }
+    ]
+  }
+]
